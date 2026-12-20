@@ -22,6 +22,8 @@ export default defineConfig({
     command: "npx next start -p 3123",
     url: "http://localhost:3123",
     reuseExistingServer: false,
+    // Browser tests run many searches from one address; scripts/check-matches.mts checks the real limit.
+    env: { MATCH_RATE_LIMIT: "1000" },
     timeout: 60_000,
   },
 });

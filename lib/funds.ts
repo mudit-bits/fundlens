@@ -2,6 +2,7 @@ import { cacheLife, cacheTag } from "next/cache";
 import { createBrowserClient } from "@/lib/supabase/client";
 import type { FundSummary } from "@/lib/discover";
 import { buildProfile, SLUG_PATTERN, type FundProfile } from "@/lib/profile";
+import { toMatchFund, type MatchFund } from "@/lib/match";
 
 /**
  * All funds with the columns the Discover page needs, cached for about an hour
@@ -100,4 +101,25 @@ export async function getPublicContacts(): Promise<Record<string, PublicContact[
     });
   }
   return bySlug;
+}
+
+/** Every fund with what matching needs (thesis, portfolio, ticket, sources). */
+export async function getMatchFunds(): Promise<MatchFund[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("funds");
+
+  const { data, error } = await createBrowserClient()
+    .from("funds")
+    .select(
+      `slug, name, aliases, fund_type, website, description, location, investment_thesis,
+       sectors, stages, geography, ticket_min, ticket_max, ticket_currency, ticket_is_estimate,
+       portfolio, source_url, verified_at,
+       team_members (name, designation, source_url),
+       sources (source_url, source_type, extracted_information, last_checked_at)`,
+    )
+    .order("name");
+
+  if (error) throw new Error(`Could not load funds: ${error.message}`);
+  return data.map((row) => toMatchFund({ ...row, fund_contacts: [] }));
 }

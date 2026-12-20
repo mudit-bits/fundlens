@@ -11,7 +11,7 @@ type NavItem = { label: string; icon: LucideIcon; href?: string };
 // Items without href arrive in later phases. They are shown, but are not links.
 const NAV_ITEMS: NavItem[] = [
   { label: "Discover", icon: Compass, href: "/" },
-  { label: "Find my investors", icon: Target },
+  { label: "Find my investors", icon: Target, href: "/match" },
   { label: "Saved investors", icon: Bookmark, href: "/saved" },
   { label: "About", icon: Info },
 ];
