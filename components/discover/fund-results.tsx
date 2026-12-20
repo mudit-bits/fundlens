@@ -13,6 +13,7 @@ import {
   type Stage,
 } from "@/lib/taxonomy";
 import { cn } from "@/lib/utils";
+import { BookmarkButton } from "@/components/saved/bookmark-button";
 
 const MAX_TAGS = 3;
 
@@ -24,11 +25,12 @@ export function FundResults({ funds, state }: { funds: FundSummary[]; state: Dis
         <table className="w-full table-fixed text-left text-[13px]">
           <caption className="sr-only">Funds matching your search and filters</caption>
           <colgroup>
-            <col className="w-[34%]" />
+            <col className="w-[33%]" />
             <col className="w-[22%]" />
             <col className="w-[15%]" />
             <col className="w-[11%]" />
-            <col className="w-[18%]" />
+            <col className="w-[15%]" />
+            <col className="w-12" />
           </colgroup>
           <thead className="bg-muted/50 text-[11px] font-medium tracking-wide text-muted-foreground uppercase">
             <tr className="border-b">
@@ -37,6 +39,7 @@ export function FundResults({ funds, state }: { funds: FundSummary[]; state: Dis
               <th scope="col" className="px-3 py-2 font-medium">Stages</th>
               <th scope="col" className="px-3 py-2 font-medium">Location</th>
               <th scope="col" className="px-3 py-2 text-right font-medium">Ticket</th>
+              <th scope="col" className="px-1 py-2"><span className="sr-only">Save</span></th>
             </tr>
           </thead>
           <tbody>
@@ -57,6 +60,9 @@ export function FundResults({ funds, state }: { funds: FundSummary[]; state: Dis
                 <td className="px-3 py-2.5 text-right">
                   <Ticket fund={fund} state={state} />
                 </td>
+                <td className="px-1 py-1.5 text-right">
+                  <BookmarkButton slug={fund.slug} name={fund.name} />
+                </td>
               </tr>
             ))}
           </tbody>
@@ -66,7 +72,12 @@ export function FundResults({ funds, state }: { funds: FundSummary[]; state: Dis
       <ul className="divide-y rounded-md border md:hidden">
         {funds.map((fund) => (
           <li key={fund.slug} data-testid="fund-card" className="space-y-2 p-3">
-            <FundIdentity fund={fund} state={state} />
+            <div className="flex items-start gap-2">
+              <div className="min-w-0 flex-1">
+                <FundIdentity fund={fund} state={state} />
+              </div>
+              <BookmarkButton slug={fund.slug} name={fund.name} />
+            </div>
             <Tags values={fund.sectors} selected={state.sector} labels={SECTOR_LABELS} />
             <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-xs">
               <dt className="text-muted-foreground">Stages</dt>

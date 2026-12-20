@@ -65,3 +65,39 @@ export async function getFundProfile(slug: string): Promise<FundProfile | null> 
   if (error) throw new Error(`Could not load fund: ${error.message}`);
   return data ? buildProfile(data) : null;
 }
+
+export type PublicContact = {
+  email: string;
+  personName: string | null;
+  designation: string | null;
+  contactType: string;
+  verificationStatus: string;
+  sourceUrl: string;
+};
+
+/** Public contacts for all funds, by fund slug. Row Level Security returns only public ones. */
+export async function getPublicContacts(): Promise<Record<string, PublicContact[]>> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("funds", "contacts");
+
+  const { data, error } = await createBrowserClient()
+    .from("fund_contacts")
+    .select("email, person_name, designation, contact_type, verification_status, source_url, funds!inner (slug)")
+    .order("email");
+
+  if (error) throw new Error(`Could not load contacts: ${error.message}`);
+
+  const bySlug: Record<string, PublicContact[]> = {};
+  for (const row of data) {
+    (bySlug[row.funds.slug] ??= []).push({
+      email: row.email,
+      personName: row.person_name,
+      designation: row.designation,
+      contactType: row.contact_type,
+      verificationStatus: row.verification_status,
+      sourceUrl: row.source_url,
+    });
+  }
+  return bySlug;
+}

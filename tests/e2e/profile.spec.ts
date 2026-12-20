@@ -90,7 +90,7 @@ for (const [path, statuses, text] of [
   test(`unknown fund shows not-found: ${path}`, async ({ page }) => {
     const response = await page.goto(path);
     expect(statuses).toContain(response?.status());
-    await expect(page.getByText(text)).toBeVisible();
+    await expect(page.getByText(text, { exact: true })).toBeVisible();
     await expect(page.locator('meta[name="robots"][content="noindex"]').first()).toBeAttached();
     await expect(page.getByRole("heading", { level: 1 })).toHaveCount(0);
     await page.getByRole("link", { name: /Back to Discover/ }).click();

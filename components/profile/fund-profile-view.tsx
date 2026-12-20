@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import type { FundProfile } from "@/lib/profile";
+import { BookmarkButton } from "@/components/saved/bookmark-button";
 import { CopyButton } from "./copy-button";
 import { SourceLink, SourceLinks, shortUrl } from "./source-links";
 
@@ -53,8 +54,10 @@ export function FundProfileView({ profile }: { profile: FundProfile }) {
               </p>
             ) : null}
           </div>
-          {/* Reserved: "Scan website for contacts" (Phase 8). Intentionally empty until it works. */}
-          <div data-slot="profile-actions" />
+          <div data-slot="profile-actions" className="flex items-center gap-2">
+            {/* Reserved: "Scan website for contacts" (Phase 8). No button until it works. */}
+            <BookmarkButton slug={profile.slug} name={profile.name} showLabel />
+          </div>
         </div>
         {profile.overview.description ? (
           <p className="max-w-3xl text-sm leading-relaxed">{profile.overview.description}</p>

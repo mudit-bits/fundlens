@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Bookmark, Compass, Info, Target, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useSavedFunds } from "@/components/saved/use-saved-funds";
 
 type NavItem = { label: string; icon: LucideIcon; href?: string };
 
@@ -11,12 +12,14 @@ type NavItem = { label: string; icon: LucideIcon; href?: string };
 const NAV_ITEMS: NavItem[] = [
   { label: "Discover", icon: Compass, href: "/" },
   { label: "Find my investors", icon: Target },
-  { label: "Saved investors", icon: Bookmark },
+  { label: "Saved investors", icon: Bookmark, href: "/saved" },
   { label: "About", icon: Info },
 ];
 
 export function AppNav({ onNavigate }: { onNavigate?: () => void }) {
   const pathname = usePathname();
+  const { items } = useSavedFunds();
+  const savedCount = items?.length ?? 0;
 
   return (
     <nav aria-label="Main" className="flex flex-col gap-0.5">
@@ -48,6 +51,11 @@ export function AppNav({ onNavigate }: { onNavigate?: () => void }) {
           >
             <Icon aria-hidden className={cn("size-4", active && "text-brand")} />
             {label}
+            {href === "/saved" && savedCount > 0 ? (
+              <span data-testid="saved-count" className="ml-auto font-mono text-[11px] text-muted-foreground tabular-nums">
+                {savedCount}
+              </span>
+            ) : null}
           </Link>
         );
       })}
