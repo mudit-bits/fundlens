@@ -1,0 +1,4457 @@
+{
+  "generated_at": "2026-12-20",
+  "batch": "Phase 3 research, funds 1-20",
+  "schema_note": "Fields mirror the planned funds table. Extra review fields: ticket_source_url, portfolio_is_partial, team_members, sources (for the sources table) and review_notes. null means not stated on the pages read.",
+  "taxonomy_note": "sectors, stages, geography and fund_type use the DRAFT Phase 2 taxonomy (not yet approved).",
+  "funds": [
+    {
+      "slug": "100x-vc",
+      "name": "100X.VC",
+      "aliases": [],
+      "fund_type": "micro-vc",
+      "website": "https://www.100x.vc/",
+      "description": "100X.VC is an early-stage venture fund investing in moonshot ideas through founder-friendly India SAFE Notes.",
+      "location": null,
+      "investment_thesis": "We fund exceptional Indian founders. We make the first institutional cheque faster and simpler, then support founders with the experience, network, and momentum they need to grow.",
+      "sectors": null,
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.100x.vc/about",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Sanjay Mehta",
+          "designation": "Founder & Partner",
+          "source_url": "https://www.100x.vc/team"
+        },
+        {
+          "name": "Ninad Karpe",
+          "designation": "Founder & Partner",
+          "source_url": "https://www.100x.vc/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.100x.vc/about",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "100X.VC is an early-stage venture fund investing in moonshot ideas through founder-friendly India SAFE Notes.",
+            "geography": "We fund exceptional Indian founders.",
+            "thesis": "We make the first institutional cheque faster and simpler"
+          }
+        },
+        {
+          "source_url": "https://www.100x.vc/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "100X.VC is the first Venture Capital firm to invest in early stage startups using founder friendly India SAFE Notes.",
+            "scale": "400+ Founders; 180 Companies; $90 Mn+ Follow-on Funding"
+          }
+        },
+        {
+          "source_url": "https://www.100x.vc/isafe",
+          "source_type": "official_website",
+          "extracted_information": {
+            "instrument": "100X.VC pioneered the iSAFE for India in July 2019. To comply with applicable Indian law, an iSAFE note takes the legal form of compulsorily convertible preference shares (CCPS).",
+            "stages": "Early-stage startups are commonly at the idea, MVP, or very early revenue stage"
+          }
+        },
+        {
+          "source_url": "https://www.100x.vc/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Sanjay Mehta and Ninad Karpe: Founder & Partner."
+          }
+        }
+      ],
+      "review_notes": [
+        "100x.vc renders with JavaScript; it was read by a page-reading agent and the key quotes (description, geography, both partners and titles) were confirmed in the raw page HTML.",
+        "Stages pre-seed and seed are inferred from ‘first institutional cheque’ and ‘idea, MVP, or very early revenue stage’ (judgement call).",
+        "No sectors, cheque size, office address or portfolio company names were found on the pages read; the site shows only ‘180 Companies’. Portfolio is an empty list.",
+        "fund_type micro-vc is a judgement call; the site says ‘early-stage venture fund’."
+      ]
+    },
+    {
+      "slug": "3one4-capital",
+      "name": "3one4 Capital",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://www.3one4capital.com/",
+      "description": "Transformative capital for the new Indian economy. We partner with early-stage companies that are mission-oriented and are setting new standards for inclusive value creation and sustainable growth.",
+      "location": null,
+      "investment_thesis": "At 3one4 Capital, we focus on select market categories and on the intersection of adjacencies that are large, growing, and ready for unique products and services. From the first cheque to IPO, we partner with founding teams to achieve disproportionally rewarding outcomes.",
+      "sectors": [
+        "saas",
+        "consumer",
+        "fintech",
+        "healthtech",
+        "enterprise"
+      ],
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Hyperface",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "CheQ",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Tracxn",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "DoSelect",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Scimplify",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Xindus",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "ZenStatement",
+          "url": null,
+          "sector": "Enterprise and SMB Digitization",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Lumio",
+          "url": null,
+          "sector": "Consumer Internet",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "AGNIT Semiconductors",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Smallest.ai",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Elivaas",
+          "url": null,
+          "sector": "Consumer Internet",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Coverself",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Rozana",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Licious",
+          "url": null,
+          "sector": "Consumer Internet",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Darwinbox",
+          "url": null,
+          "sector": "SaaS",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Open",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Jupiter",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Elixiir Foods",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "R for Rabbit",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "WeRize",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Everstage",
+          "url": null,
+          "sector": "SaaS",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Loco",
+          "url": null,
+          "sector": "Consumer Internet",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Bugworks",
+          "url": null,
+          "sector": "Digital Health",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Fermbox",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Dozee",
+          "url": null,
+          "sector": "Digital Health",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "BetterPlace",
+          "url": null,
+          "sector": "SaaS",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Exponent Energy",
+          "url": null,
+          "sector": "Enterprise and SMB Digitization",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Raise Financial Services",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "Eka.Care",
+          "url": null,
+          "sector": "Digital Health",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        },
+        {
+          "name": "ePlane.ai",
+          "url": null,
+          "sector": "Enterprise and SMB Digitization",
+          "source_url": "https://www.3one4capital.com/portfolio"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.3one4capital.com/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Pranav Pai",
+          "designation": "Founding Partner",
+          "source_url": "https://www.3one4capital.com/team"
+        },
+        {
+          "name": "Siddarth Pai",
+          "designation": "Founding Partner",
+          "source_url": "https://www.3one4capital.com/team"
+        },
+        {
+          "name": "Anurag Ramdasan",
+          "designation": "Partner",
+          "source_url": "https://www.3one4capital.com/team"
+        },
+        {
+          "name": "Nruthya Madappa",
+          "designation": "Partner",
+          "source_url": "https://www.3one4capital.com/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.3one4capital.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "At 3one4, we are biased towards action and channel the relevant resources to support generational innovation engines out of India. We partner with early-stage companies that are mission-oriented ...",
+            "sectors": "Focus Areas: SaaS; Consumer Internet; Fintech; Digital Health; Enterprise & SMB Digitization",
+            "scale": "$570m Committed Capital"
+          }
+        },
+        {
+          "source_url": "https://www.3one4capital.com/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "63 company cards with ‘Entry Stage’ and ‘Focus Area’. Entry stages shown: Seed 36, Series A 8, Series A1 2, Series B 2, Pre Series A 1, Pre Series B 1, not shown 14. First 30 recorded.",
+            "focus_area_filters": "Consumer Tech, Enterprise and SMB Digitization, Digital Health, SaaS, Fintech, Consumer Internet"
+          }
+        },
+        {
+          "source_url": "https://www.3one4capital.com/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Pranav Pai and Siddarth Pai (Founding Partner), Anurag Ramdasan and Nruthya Madappa (Partner)."
+          }
+        }
+      ],
+      "review_notes": [
+        "‘Early-stage’ was mapped to seed and series-a; most portfolio entry stages shown are Seed, with some Series A and a few Series B (judgement call).",
+        "Nruthya Madappa is shown as ‘Director’ in the home-page carousel but ‘Partner’ on the team page; the team page title was used.",
+        "Office location was not found on the pages read (the contact page shows only a form), so location is null.",
+        "No ticket size was found.",
+        "Portfolio website links are not shown on the cards, so url is null."
+      ]
+    },
+    {
+      "slug": "accel-india",
+      "name": "Accel India",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://www.accel.com/",
+      "description": "Accel is a global venture capital firm that is the first partner to exceptional teams everywhere. Its India funds are managed from Bengaluru.",
+      "location": "Bengaluru, India (Koramangala)",
+      "investment_thesis": "Accel’s sixth India fund is primarily invested in seed and early stage startups in India. Accel runs Accel Atoms, its pre-seed and seed program for Indian and Indian-origin founders.",
+      "sectors": [
+        "saas",
+        "consumer",
+        "enterprise",
+        "ai",
+        "fintech"
+      ],
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "geography": [
+        "india",
+        "south-east-asia"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Zetwerk",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.accel.com/"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.accel.com/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Mahendran Balachandran",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        },
+        {
+          "name": "Abhinav Chaturvedi",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        },
+        {
+          "name": "Anand Daniel",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        },
+        {
+          "name": "Dinesh Katiyar",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        },
+        {
+          "name": "Shekhar Kirani",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        },
+        {
+          "name": "Subrata Mitra",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        },
+        {
+          "name": "Prashanth Prakash",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        },
+        {
+          "name": "Barath Shankar Subramanian",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        },
+        {
+          "name": "Prayank Swaroop",
+          "designation": null,
+          "source_url": "https://www.accel.com/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.accel.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "Accel is a global venture capital firm that is the first partner to exceptional teams everywhere",
+            "stages_firmwide": "Accel invests at the early and late stage from offices in Palo Alto, San Francisco, London and Bengaluru.",
+            "india_fund": "Accel’s sixth India fund is primarily invested in seed and early stage startups in India.",
+            "india_stages": "As of March 2022, Accel was the first institutional investor in over 85% of its investments in India and Southeast Asia … 95% of its investments in the region were Seed or Series A",
+            "atoms": "Accel Atoms is Accel’s pre-seed and seed program",
+            "sectors_firmwide": "Largest focus areas: Cloud / SaaS, Consumer, Enterprise, AI, Fintech",
+            "location": "886/A, Confident Electra, 17th E Main Road, opposite Koramangala club, 6th Block, Koramangala 560095",
+            "portfolio": "Zetwerk’s IPO: Building India’s Universal Factory"
+          }
+        },
+        {
+          "source_url": "https://www.accel.com/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Nine people shown as ‘Based in: Bangalore’; the team page shows no job titles."
+          }
+        }
+      ],
+      "review_notes": [
+        "accel.com renders with JavaScript, so it was read by a page-reading agent; a second, independent agent confirmed every quote used here word for word. The site says its figures are ‘as of October 2026’.",
+        "Accel does not use ‘Accel India’ as a brand on its site; its India funds are named ‘Accel India VI/VIII/9 L.P.’. The record name follows the spec’s candidate list — please confirm.",
+        "Sectors are Accel’s firm-wide ‘largest focus areas’, not India-specific.",
+        "Stages come from the India statements (seed and early stage; 95% Seed or Series A; Atoms is pre-seed and seed).",
+        "No fund cheque size is stated. Accel Atoms offers ‘up to $1 million’, but that is a program, so it was not used as the ticket size.",
+        "Only Zetwerk is recorded: the companies page has no region labels, so other companies could not be confirmed as India investments from Accel’s own text.",
+        "Team members are the nine people ‘Based in: Bangalore’; titles are not shown, so designation is null."
+      ]
+    },
+    {
+      "slug": "artha-india-ventures",
+      "name": "Artha India Ventures",
+      "aliases": [
+        "Artha Venture Fund"
+      ],
+      "fund_type": "micro-vc",
+      "website": "https://www.artha.group/",
+      "description": "Venture capital firm managing Artha Venture Fund, an early-stage micro VC fund.",
+      "location": null,
+      "investment_thesis": "AVF II will invest in 36 seed-stage startups across four themes — premium consumption, fintech infrastructure, applied AI and deep tech — focusing on fewer, higher-conviction investments in startups that are post-seed, post-revenue and raising ₹4–10 crore rounds.",
+      "sectors": [
+        "consumer",
+        "fintech",
+        "ai",
+        "deeptech"
+      ],
+      "stages": [
+        "seed"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": 40000000,
+      "ticket_max": 40000000,
+      "ticket_currency": "INR",
+      "ticket_is_estimate": true,
+      "ticket_source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html",
+      "portfolio": [
+        {
+          "name": "Agnikul Cosmos",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html"
+        },
+        {
+          "name": "Everest Fleet",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html"
+        },
+        {
+          "name": "LenDenClub",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html"
+        },
+        {
+          "name": "Daalchini",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html"
+        },
+        {
+          "name": "InstaAstro",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html"
+        },
+        {
+          "name": "GetWork",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Anirudh A. Damani",
+          "designation": "Managing Partner",
+          "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.business-standard.com/amp/companies/news/artha-india-ventures-first-close-artha-venture-fund-ii-500-cr-125101400437_1.html",
+          "source_type": "news",
+          "extracted_information": {
+            "publisher": "Business Standard",
+            "fund": "Venture capital firm Artha India Ventures on Tuesday announced the first close of ₹250 crore for its second early-stage micro VC fund, Artha Venture Fund II.",
+            "sectors_and_stage": "From this fund, the firm will invest in 36 seed-stage startups across four themes — premium consumption, fintech infrastructure, applied artificial intelligence (AI), and deep tech.",
+            "ticket": "It will deploy ₹4 crore in initial cheques and double down with follow-on investments of ₹8-16 crore.",
+            "team": "Anirudh A. Damani, Managing Partner of Artha Venture Fund",
+            "portfolio": "The first fund includes a portfolio of 32 companies such as Agnikul Cosmos, Everest Fleet, LenDenClub, Daalchini, InstaAstro, and GetWork."
+          }
+        },
+        {
+          "source_url": "https://india.entrepreneur.com/news-and-trends/artha-india-ventures-announces-fund-ii-raises-rs250cr-in/498319",
+          "source_type": "news",
+          "extracted_information": {
+            "publisher": "Entrepreneur India",
+            "confirms": "AVF II will invest in 36 seed-stage startups across 4 themes like premium consumption, fintech infrastructure, applied AI, and deep tech ... deploying INR 4 crore initial cheques, followed up by INR 8-16 crore follow-on investments",
+            "stage_detail": "will selectively back startups that are post-seed, post-revenue, and raising INR 4–10 crore rounds"
+          }
+        }
+      ],
+      "review_notes": [
+        "SECONDARY SOURCES ONLY. The official site artha.group renders with JavaScript and showed no text to page readers. Its script bundle contains fund details but also placeholder sample data (e.g. a team list with empty profile links), so nothing was taken from it.",
+        "All facts come from two independent news reports (Business Standard and Entrepreneur India) that agree; ticket_is_estimate is true because the source is not the fund itself.",
+        "Ticket is the ₹4 crore initial cheque for Fund II (min = max = 40,000,000 INR); follow-ons of ₹8–16 crore are kept in sources.",
+        "geography india is inferred from the firm’s name and the articles’ India context (judgement call).",
+        "The website URL is where artha.vc, artha.fund and artha.ventures all redirect.",
+        "Office location was not confirmed, so it is null. fund_type micro-vc follows the articles’ ‘micro VC fund’."
+      ]
+    },
+    {
+      "slug": "athera-venture-partners",
+      "name": "Athera Venture Partners",
+      "aliases": [
+        "Inventus Capital India",
+        "Inventus India"
+      ],
+      "fund_type": "vc",
+      "website": "https://www.atheravp.com/",
+      "description": "India’s early-stage firm, built for the long run. We’ve been backing India’s most resilient technology founders since 2008.",
+      "location": "Bengaluru, India",
+      "investment_thesis": "We are drawn to companies where technology is core to the business, not just a delivery layer. We look for IP that deepens over time, software leverage that scales efficiently, and automation that builds a hard-to-replicate position.",
+      "sectors": [
+        "consumer",
+        "enterprise",
+        "saas",
+        "deeptech",
+        "fintech"
+      ],
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": 40000000,
+      "ticket_max": 250000000,
+      "ticket_currency": "INR",
+      "ticket_is_estimate": false,
+      "ticket_source_url": "https://www.atheravp.com/approach",
+      "portfolio": [
+        {
+          "name": "PolicyBazaar",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "redBus",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "MoveInSync",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "HealthifyMe",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Pixxel",
+          "url": null,
+          "sector": "Deep Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Euler",
+          "url": null,
+          "sector": "Deep Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Unbxd",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Playshifu",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Ati Motors",
+          "url": null,
+          "sector": "Deep Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "ClickPost",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Beacon",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Picsee",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Aasaanjobs",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Hyperbots",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Sokrati",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Tricog",
+          "url": null,
+          "sector": "Deep Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "worxogo",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "BluArmor",
+          "url": null,
+          "sector": "Deep Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Clootrack",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "CynLr",
+          "url": null,
+          "sector": "Deep Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Firecompass",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "FundsIndia",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Funtoot",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "HiFy",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Terra",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Insta Health",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Knolskape",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "Savaari",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "VuNet Systems",
+          "url": null,
+          "sector": "Enterprise/SaaS",
+          "source_url": "https://www.atheravp.com/portfolio"
+        },
+        {
+          "name": "cbazaar",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.atheravp.com/portfolio"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.atheravp.com/about",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Rutvik Doshi",
+          "designation": "General Partner",
+          "source_url": "https://www.atheravp.com/team"
+        },
+        {
+          "name": "Parag Dhol",
+          "designation": "General Partner",
+          "source_url": "https://www.atheravp.com/team"
+        },
+        {
+          "name": "Samir Kumar",
+          "designation": "General Partner",
+          "source_url": "https://www.atheravp.com/team"
+        },
+        {
+          "name": "Rajiv Mehta",
+          "designation": "General Partner",
+          "source_url": "https://www.atheravp.com/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.atheravp.com/about",
+          "source_type": "official_website",
+          "extracted_information": {
+            "aliases": "We started as Inventus India in 2008 ... Launched Inventus Capital India with a contrarian thesis ... Rebranded to reflect what we had always been: an independent, India-first firm with a single-minded focus on early-stage technology companies built to last.",
+            "location": "1st Floor, G.R. Primus, 69/1, 1st Cross, Domlur (Near Domlur Post Office), Bangalore 560 071"
+          }
+        },
+        {
+          "source_url": "https://www.atheravp.com/approach",
+          "source_type": "official_website",
+          "extracted_information": {
+            "stages": "Stage: Seed to Series A",
+            "ticket": "Check Size: ₹4Cr – ₹25Cr initial; up to ₹50Cr total across follow-ons",
+            "sectors": "Sectors: Consumer Tech, Enterprise / SaaS, Deep Tech, FinTech",
+            "geography": "Geography: Indian Startup, India-origin companies targeting global markets",
+            "exclusions": "We currently don’t invest in pure crypto / NFT plays, late-stage companies, or businesses where technology is not a core part of the value proposition."
+          }
+        },
+        {
+          "source_url": "https://www.atheravp.com/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "44 companies across 3 sectors — from seed to scale. First 30 cards in page order recorded with sector labels."
+          }
+        },
+        {
+          "source_url": "https://www.atheravp.com/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "General Partners: Rutvik Doshi, Parag Dhol, Samir Kumar, Rajiv Mehta."
+          }
+        }
+      ],
+      "review_notes": [
+        "Ticket is the stated initial cheque ₹4 crore–₹25 crore (40,000,000–250,000,000 INR); up to ₹50 crore total including follow-ons is kept in sources.",
+        "Former names Inventus India / Inventus Capital India come from the fund’s own About page.",
+        "The check size and geography values were missing from the plain-text extraction and were read from the raw page HTML instead.",
+        "‘India-origin companies targeting global markets’ was mapped to india only."
+      ]
+    },
+    {
+      "slug": "axilor-ventures",
+      "name": "Axilor Ventures",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://www.axilor.com/",
+      "description": "Axilor Ventures is an active seed fund. Founded by some of the most respected entrepreneurs, Axilor helps early stage startups succeed.",
+      "location": null,
+      "investment_thesis": "To be the thesis-driven partners of choice for start-ups; we have always believed in going wide at the fund level and deep at the sector level. We offer early capital at founder-friendly terms.",
+      "sectors": [
+        "logistics",
+        "saas",
+        "enterprise",
+        "healthtech",
+        "agritech"
+      ],
+      "stages": [
+        "seed"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": 500000,
+      "ticket_max": 750000,
+      "ticket_currency": "USD",
+      "ticket_is_estimate": false,
+      "ticket_source_url": "https://www.axilor.com/about",
+      "portfolio": [
+        {
+          "name": "MetalBook",
+          "url": null,
+          "sector": "Supply Chain",
+          "source_url": "https://www.axilor.com/portfolio/"
+        },
+        {
+          "name": "Wiz",
+          "url": null,
+          "sector": "Global Enterprise SaaS",
+          "source_url": "https://www.axilor.com/portfolio/"
+        },
+        {
+          "name": "Enkash",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.axilor.com/portfolio/"
+        },
+        {
+          "name": "Vyapar",
+          "url": null,
+          "sector": "SMB Tech",
+          "source_url": "https://www.axilor.com/portfolio/"
+        },
+        {
+          "name": "Medfin",
+          "url": null,
+          "sector": "HealthCare",
+          "source_url": "https://www.axilor.com/portfolio/"
+        },
+        {
+          "name": "5C Network",
+          "url": null,
+          "sector": "HealthCare",
+          "source_url": "https://www.axilor.com/portfolio/"
+        },
+        {
+          "name": "Twixor",
+          "url": null,
+          "sector": "Global Enterprise SaaS",
+          "source_url": "https://www.axilor.com/portfolio/"
+        },
+        {
+          "name": "Capgrid",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.axilor.com/"
+        },
+        {
+          "name": "SwitchOn",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.axilor.com/"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.axilor.com/about",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "S Gopalakrishnan",
+          "designation": "Founder; Chairman",
+          "source_url": "https://www.axilor.com/people"
+        },
+        {
+          "name": "SD Shibulal",
+          "designation": "Founder",
+          "source_url": "https://www.axilor.com/people"
+        },
+        {
+          "name": "Srinath Batni",
+          "designation": "Founder",
+          "source_url": "https://www.axilor.com/people"
+        },
+        {
+          "name": "Prof. Tarun Khanna",
+          "designation": "Founder",
+          "source_url": "https://www.axilor.com/people"
+        },
+        {
+          "name": "Ganapathy Venugopal",
+          "designation": "Founder",
+          "source_url": "https://www.axilor.com/people"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.axilor.com/about",
+          "source_type": "official_website",
+          "extracted_information": {
+            "ticket": "We invest in 8-12 startups each year. We invest between $500k-$750k in each startup through our seed funding programs.",
+            "thesis": "To be the thesis-driven partners of choice for start-ups; we have always believed in going wide at the fund level and deep at the sector level.",
+            "follow_on": "75% of our start-ups have a Series A follow-on investment"
+          }
+        },
+        {
+          "source_url": "https://www.axilor.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "Axilor Ventures is an Active Seed Fund. Founded by some of the most respected entrepreneurs, Axilor helps early stage startups succeed.",
+            "sectors": "Explore inspiring success stories in Supply Chain, Enterprise SaaS, Healthcare, and Agriculture.",
+            "scale": "60+ Portfolio Companies; 2 Funds, ATF 1 & ATF 2"
+          }
+        },
+        {
+          "source_url": "https://www.axilor.com/portfolio/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "Seven featured companies with sector labels; Capgrid and SwitchOn are featured on the home page."
+          }
+        },
+        {
+          "source_url": "https://www.axilor.com/people",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Founders group: S Gopalakrishnan, SD Shibulal, Srinath Batni, Prof. Tarun Khanna, Ganapathy Venugopal. Bio: ‘Mr Senapathy “Kris” Gopalakrishnan is the Chairman of Axilor Ventures, a seed fund.’"
+          }
+        }
+      ],
+      "review_notes": [
+        "The home page contains leftover template text (a restaurant menu); it was ignored.",
+        "Team titles are not shown; ‘Founder’ is the group heading on the People page, and ‘Chairman’ comes from S Gopalakrishnan’s bio. The investment team (no titles shown) was not recorded.",
+        "geography india is inferred from ‘the seed stage startup ecosystem in India’ in a founder testimonial; the site does not state an investment geography.",
+        "Office address was not found in the page text, so location is null.",
+        "Sector mapping: Supply Chain→logistics, Enterprise SaaS→saas and enterprise, Healthcare→healthtech, Agriculture→agritech."
+      ]
+    },
+    {
+      "slug": "blume-ventures",
+      "name": "Blume Ventures",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://blume.vc/",
+      "description": "In 2010, Karthik Reddy and Sanjay Nath founded Blume Ventures with a mission to reimagine startup financing for India.",
+      "location": "Mumbai, India (also offices in Bengaluru, Delhi, Gandhinagar (GIFT City) and San Francisco)",
+      "investment_thesis": "Transformational companies are led and built by revolutionary founders. We back these founders early and remain lifelong partners. We typically partner with these founders at a very early stage, helping them achieve product-market fit and power through the first point of scale.",
+      "sectors": null,
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Ollive AI",
+          "url": null,
+          "sector": "AI/ ML",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Jai Kisan",
+          "url": null,
+          "sector": "AgriTech",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Niqo Robotics",
+          "url": null,
+          "sector": "AgriTech",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Stellapps",
+          "url": null,
+          "sector": "AgriTech",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Atomicwork",
+          "url": null,
+          "sector": "Artificial Intelligence",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Clientell",
+          "url": null,
+          "sector": "Artificial Intelligence",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Confido Health",
+          "url": null,
+          "sector": "Artificial Intelligence",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "SiftHub",
+          "url": null,
+          "sector": "Artificial Intelligence",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Aerem",
+          "url": null,
+          "sector": "B2B Commerce & Marketplaces",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "ApnaKlub",
+          "url": null,
+          "sector": "B2B Commerce & Marketplaces",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Bambrew",
+          "url": null,
+          "sector": "B2B Commerce & Marketplaces",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Cashify",
+          "url": null,
+          "sector": "B2B Commerce & Marketplaces",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Classplus",
+          "url": null,
+          "sector": "B2B Commerce & Marketplaces",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Procol",
+          "url": null,
+          "sector": "B2B Commerce & Marketplaces",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Spinny",
+          "url": null,
+          "sector": "B2B Commerce & Marketplaces",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Bidso",
+          "url": null,
+          "sector": "B2B Manufacturing",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Battery Smart",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "BHIVE Workspace",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Dunzo",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "E2E Networks",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Ethereal Machines",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Exotel",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Futwork",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "HealthAssure",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "IDfy",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Infollion",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Kaleidofin",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Leverage Edu",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Printo",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        },
+        {
+          "name": "Qyuki",
+          "url": null,
+          "sector": "B2B Services",
+          "source_url": "https://blume.vc/startups"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://blume.vc/about",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Karthik Reddy",
+          "designation": "Co-founder and Partner",
+          "source_url": "https://blume.vc/work-with-us"
+        },
+        {
+          "name": "Sanjay Nath",
+          "designation": "Co-founder",
+          "source_url": "https://blume.vc/about"
+        },
+        {
+          "name": "Ashish Fafadia",
+          "designation": "Partner",
+          "source_url": "https://blume.vc/work-with-us"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://blume.vc/about",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "In 2010, Karthik Reddy and Sanjay Nath founded Blume Ventures with a mission to reimagine startup financing for India.",
+            "stages": "We typically partner with these founders at a very early stage, helping them achieve product-market fit and power through the first point of scale.",
+            "holding_period": "We remain steadfast supporters to these founders, staying invested for anywhere from eight to ten years",
+            "location": "Unit No. 4, Jetha Compound, Opp. Nirmal Park, Byculla East, Mumbai - 400027"
+          }
+        },
+        {
+          "source_url": "https://blume.vc/work-with-us",
+          "source_type": "official_website",
+          "extracted_information": {
+            "partners": "Listen to our partners Karthik Reddy and Ashish Fafadia",
+            "offices": "We are present across five cities now. Mumbai is our biggest office and Bangalore the next largest ... Delhi, Gandhinagar (GIFT City) and San Francisco are the remaining offices.",
+            "growth": "Growth Investments Team, focused on driving scale for breakout portfolio companies."
+          }
+        },
+        {
+          "source_url": "https://blume.vc/startups",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "First 30 companies in page order, with the sector heading they appear under. Stage filters on the page: Early Stage, Growth Stage, IPO, Unicorn."
+          }
+        },
+        {
+          "source_url": "https://blume.vc/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Team page groups people as Corporate, Investment and Platform teams and shows no titles."
+          }
+        }
+      ],
+      "review_notes": [
+        "Home page blume.vc returns 403 (bot check) to automated readers; it was not bypassed. Sub-pages /about, /work-with-us, /team and /startups were read through a page-reading agent, and the key quotes were then re-checked against the raw HTML of /about and /work-with-us.",
+        "Sectors are not stated as a focus anywhere read, so left null (the portfolio page has sector headings only).",
+        "‘Very early stage … through the first point of scale’ was mapped to seed and series-a (judgement call). The growth team supports existing portfolio companies, so growth was not added.",
+        "Titles: ‘Co-founder’ comes from ‘Karthik Reddy and Sanjay Nath founded Blume Ventures’; ‘Partner’ from ‘our partners Karthik Reddy and Ashish Fafadia’. The team page shows no titles.",
+        "Portfolio sector values are Blume’s own headings.",
+        "No ticket size was found on the pages read."
+      ]
+    },
+    {
+      "slug": "chiratae-ventures",
+      "name": "Chiratae Ventures",
+      "aliases": [
+        "IDG Ventures India"
+      ],
+      "fund_type": "vc",
+      "website": "https://chiratae.com/",
+      "description": "Chiratae is India’s largest home grown venture capital fund. We invest in disruptive technology startups.",
+      "location": "Bengaluru, India (also Mumbai and Gurugram)",
+      "investment_thesis": "With a thesis-driven approach through which we manoeuvre untapped opportunities in the market, and focus on these white spaces to make smart investments. We support audacious entrepreneurs who leverage technology to build for India and the world.",
+      "sectors": [
+        "mobility",
+        "saas",
+        "edtech",
+        "consumer",
+        "healthtech",
+        "climate",
+        "fintech",
+        "agritech",
+        "deeptech"
+      ],
+      "stages": null,
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Aether Biomedical",
+          "url": "https://www.aetherbiomedical.com/",
+          "sector": "DeepTech, HealthTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Agrostar",
+          "url": "https://www.corporate.agrostar.in/",
+          "sector": "AgriTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Aroleap",
+          "url": "https://www.aroleap.com/",
+          "sector": "ConsumerTech, HealthTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Artium",
+          "url": "https://www.artiumacademy.com",
+          "sector": "ConsumerTech, EdTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Aura Smart",
+          "url": "https://www.aura-smart.com",
+          "sector": "ConsumerTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "BeepKart",
+          "url": null,
+          "sector": "ConsumerTech, B2B",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Blowhorn",
+          "url": "https://blowhorn.com/",
+          "sector": "ConsumerTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "BONUSHUB DIGITAL SOLUTIONS PRIVATE LIMITED",
+          "url": "https://bonushub.co.in",
+          "sector": "FinTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Bounce",
+          "url": "https://bounceinfinity.com/",
+          "sector": "ClimateTech, Mobility",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "BuyStars",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Bytelearn Inc",
+          "url": null,
+          "sector": "EdTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Cavli Wireless",
+          "url": "https://www.cavliwireless.com",
+          "sector": "DeepTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Climat Today",
+          "url": null,
+          "sector": "DeepTech, B2B",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "ClaimBuddy",
+          "url": null,
+          "sector": "HealthTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Clientell",
+          "url": "https://www.getclientell.com/",
+          "sector": "SaaS",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "ContraVault AI",
+          "url": "https://www.contravault.com/",
+          "sector": "FinTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Cropin",
+          "url": "https://www.cropin.com",
+          "sector": "SaaS, AgriTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "CtrlB",
+          "url": "https://ctrlb.ai/",
+          "sector": "DeepTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "CultFit",
+          "url": "https://www.cult.fit/",
+          "sector": "ConsumerTech, HealthTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Curefoods",
+          "url": "https://eatfit.in/",
+          "sector": "ConsumerTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Deepfence",
+          "url": null,
+          "sector": "SaaS",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Dezy (smiles.ai)",
+          "url": "https://www.dezy.com",
+          "sector": "HealthTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "DreamVu Inc",
+          "url": null,
+          "sector": "DeepTech, HealthTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Dr. Paws",
+          "url": "https://visitdrpaws.com/",
+          "sector": "ConsumerTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Emitrr",
+          "url": "https://emitrr.com/",
+          "sector": "SaaS",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "ERGOS",
+          "url": "https://www.ergos.in",
+          "sector": "FinTech, AgriTech",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Expand My Business",
+          "url": null,
+          "sector": "B2B",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Expertia AI",
+          "url": null,
+          "sector": "SaaS",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Freehand",
+          "url": "https://www.freehand.ai/",
+          "sector": "SaaS",
+          "source_url": "https://chiratae.com/companies/"
+        },
+        {
+          "name": "Frinks.ai",
+          "url": "https://frinks.ai/",
+          "sector": "SaaS, DeepTech",
+          "source_url": "https://chiratae.com/companies/"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://chiratae.com/about-us/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Sudhir Sethi",
+          "designation": "Founder & Chairman",
+          "source_url": "https://chiratae.com/team/"
+        },
+        {
+          "name": "TC Meenakshisundaram",
+          "designation": "Founder & Vice Chairman",
+          "source_url": "https://chiratae.com/team/"
+        },
+        {
+          "name": "Venkatesh Peddi",
+          "designation": "Managing Director",
+          "source_url": "https://chiratae.com/team/"
+        },
+        {
+          "name": "Ranjith Menon",
+          "designation": "Managing Director",
+          "source_url": "https://chiratae.com/team/"
+        },
+        {
+          "name": "Anoop N Menon",
+          "designation": "Investment Partner",
+          "source_url": "https://chiratae.com/team/"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://chiratae.com/about-us/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "And Chiratae is India’s Largest Home Grown Venture Capital Fund ... We invest in disruptive technology startups",
+            "sectors": "Across multiple sectors: Mobility, SaaS, Commerce 2.0, EdTech, Consumer Tech, HealthTech, Climate Tech, FinTech, AgriTech, B2B, Deep Tech",
+            "scale": "20 Years in existence, $1.4 Billion AUM, 7 Funds, 145+ Investments, 89 Exits, 7 IPOs, 8 Unicorns"
+          }
+        },
+        {
+          "source_url": "https://chiratae.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "seed_program": "Chiratae Sonic is our seed initiative, which guarantees a 48 hours turnaround time on seed investment of less than or equal to $ 500,00 up to $ 2 million"
+          }
+        },
+        {
+          "source_url": "https://chiratae.com/companies/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "geography": "We support audacious entrepreneurs who leverage technology to build for India and the world.",
+            "portfolio": "First 30 company cards in A-Z order, with Chiratae’s sector labels and the website link shown on each card."
+          }
+        },
+        {
+          "source_url": "https://chiratae.com/team/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Investment Advisors: Sudhir Sethi (Founder & Chairman), TC Meenakshisundaram (Founder & Vice Chairman), Venkatesh Peddi and Ranjith Menon (Managing Director), Anoop N Menon (Investment Partner)."
+          }
+        },
+        {
+          "source_url": "https://chiratae.com/contact/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "location": "Bengaluru: 3rd Floor (A and B Wing), Sobha Pearl 1, Commissariat Road, Bengaluru, Karnataka-560025. Also offices in Mumbai (BKC) and New Delhi (Gurugram)."
+          }
+        },
+        {
+          "source_url": "https://chiratae.com/idg-ventures-india-re-brands-to-chiratae-ventures/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "aliases": "Bangalore, Oct 9, 2018: IDG Ventures India, one of the country’s leading venture capital firms with over $470 m assets under advisory and a presence in 3 locations, has today announced a re-branding to Chiratae Ventures."
+          }
+        }
+      ],
+      "review_notes": [
+        "Stages are not stated in words on the pages read, so left null. Chiratae Sonic is a seed program, and a ‘Chiratae Growth Fund I’ is listed among its funds, which suggests seed and growth, but this was not recorded as a stage list.",
+        "The Sonic seed amount on the home page is garbled (‘less than or equal to $ 500,00 up to $ 2 million’), so no ticket size was recorded.",
+        "‘Commerce 2.0’ and ‘B2B’ have no matching FundLens sector, so they were not mapped.",
+        "Portfolio website links come from each company card; some cards have none (null). Some portfolio companies are outside India (e.g. Poland, US).",
+        "Team names are written in normal case; the site shows some in capitals.",
+        "Former name IDG Ventures India comes from the fund’s own 2018 press release on chiratae.com."
+      ]
+    },
+    {
+      "slug": "elevation-capital",
+      "name": "Elevation Capital",
+      "aliases": [
+        "SAIF Partners"
+      ],
+      "fund_type": "vc",
+      "website": "https://www.elevationcapital.com/",
+      "description": "Built for the audacious. Our investment team, with over 20 years of expertise, inspires and shapes possibilities with you.",
+      "location": "Bengaluru and Delhi-NCR, India",
+      "investment_thesis": "One of One. From Day One. All In. It is never too early to reach out to us. Over 20+ years of working with exceptional founders, we have realised that high-quality support at early stages dramatically improves the chances of success.",
+      "sectors": [
+        "consumer",
+        "d2c",
+        "fintech",
+        "enterprise",
+        "ai",
+        "deeptech",
+        "healthtech"
+      ],
+      "stages": [
+        "seed",
+        "series-a",
+        "growth"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Acko",
+          "url": null,
+          "sector": "Fintech & Financial Services",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Adopt AI",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Airblack",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "AppsForBharat",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Atlys",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Axio",
+          "url": null,
+          "sector": "Fintech & Financial Services",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Aye Finance",
+          "url": null,
+          "sector": "Fintech & Financial Services",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Belong",
+          "url": null,
+          "sector": "Fintech & Financial Services",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Bliss Club",
+          "url": null,
+          "sector": "Consumer Brands",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "BookMyShow",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Brite",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "California Burrito",
+          "url": null,
+          "sector": "Consumer Brands",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Chaayos",
+          "url": null,
+          "sector": "Consumer Brands",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "CityMall",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Clear",
+          "url": null,
+          "sector": "Fintech & Financial Services",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Comet",
+          "url": null,
+          "sector": "Consumer Brands",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Composio",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Country Delight",
+          "url": null,
+          "sector": "Consumer Brands",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Curelink",
+          "url": null,
+          "sector": "Healthcare",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Detect Technologies",
+          "url": null,
+          "sector": "Frontier Tech",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Dextr AI",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Dezerv",
+          "url": null,
+          "sector": "Fintech & Financial Services",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Drivetrain",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Everstage",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Factors.ai",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Famapp",
+          "url": null,
+          "sector": "Fintech & Financial Services",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "FarEye",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Fashinza",
+          "url": null,
+          "sector": "Enterprise AI",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "FirstCry",
+          "url": null,
+          "sector": "Consumer Brands",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        },
+        {
+          "name": "Flecks Labs",
+          "url": null,
+          "sector": "Consumer Tech",
+          "source_url": "https://www.elevationcapital.com/portfolio"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.elevationcapital.com/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Ravi Adusumalli",
+          "designation": "Co-Managing Partner",
+          "source_url": "https://www.elevationcapital.com/team"
+        },
+        {
+          "name": "Mukul Arora",
+          "designation": "Co-Managing Partner",
+          "source_url": "https://www.elevationcapital.com/team"
+        },
+        {
+          "name": "Mridul Arora",
+          "designation": "Partner",
+          "source_url": "https://www.elevationcapital.com/team"
+        },
+        {
+          "name": "Vaas Bhaskar",
+          "designation": "Partner",
+          "source_url": "https://www.elevationcapital.com/team"
+        },
+        {
+          "name": "Chirag Chadha",
+          "designation": "Partner",
+          "source_url": "https://www.elevationcapital.com/team"
+        },
+        {
+          "name": "Krishna Mehra",
+          "designation": "Partner",
+          "source_url": "https://www.elevationcapital.com/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.elevationcapital.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "sectors": "Sectoral Expertise: Consumer Tech, Consumer Brands, Fintech & Financial Services, Enterprise AI, Frontier Tech, Healthcare",
+            "description": "Built for the Audacious ... Our investment team, with over 20 years of expertise, inspires and shapes possibilities with you."
+          }
+        },
+        {
+          "source_url": "https://www.elevationcapital.com/philosophy",
+          "source_type": "official_website",
+          "extracted_information": {
+            "stages": "It is never too early to reach out to us. Our partnership with founders in realizing their vision starts from Day One.",
+            "location": "Bengaluru, India; Delhi-NCR, India"
+          }
+        },
+        {
+          "source_url": "https://www.elevationcapital.com/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "113 company cards with sector and ‘Investing Stage’. Investing stages: Seed 53, Series A 40, Growth 18, Public 2. First 30 in A-Z order recorded."
+          }
+        },
+        {
+          "source_url": "https://www.elevationcapital.com/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Ravi Adusumalli and Mukul Arora: Co-Managing Partner. Mridul Arora, Vaas Bhaskar, Chirag Chadha, Krishna Mehra: Partner."
+          }
+        },
+        {
+          "source_url": "https://techcrunch.com/2020/10/19/saif-partners-rebrands-elevation-capital-400-million-india-fund/",
+          "source_type": "news",
+          "extracted_information": {
+            "publisher": "TechCrunch",
+            "aliases": "SAIF Partners has raised $400 million for a new fund and rebranded the 18-year-old influential venture capital firm"
+          }
+        }
+      ],
+      "review_notes": [
+        "Stages seed, series-a and growth come from the ‘Investing Stage’ shown on portfolio cards (Seed 53, Series A 40, Growth 18) plus ‘starts from Day One’ (judgement call).",
+        "Sector mapping: Consumer Brands→d2c, Enterprise AI→enterprise and ai, Frontier Tech→deeptech, Healthcare→healthtech.",
+        "Former name SAIF Partners comes from TechCrunch (secondary source), not the fund’s own site.",
+        "Partners with operating roles (CFO, General Counsel, Corporate Development) were left out.",
+        "No ticket size was found."
+      ]
+    },
+    {
+      "slug": "eximius-ventures",
+      "name": "Eximius Ventures",
+      "aliases": [],
+      "fund_type": "micro-vc",
+      "website": "https://eximiusvc.com/",
+      "description": "Pre-seed stage venture capital in India. As a pre-seed stage fund, we support startups in their earliest stages — we write ‘Cheque Zero’.",
+      "location": "Delhi and Bengaluru, India",
+      "investment_thesis": "We invest only out of pure conviction, driven by sectoral thesis and a unique view on the space. Focusing on Bharat to the World across FinAI, Enterprise AI and Consumer AI.",
+      "sectors": [
+        "fintech",
+        "ai",
+        "enterprise",
+        "consumer"
+      ],
+      "stages": [
+        "pre-seed"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Myca",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "ProLearn",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "EarthSync",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "CuePilot AI",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Handpickd",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "MyNaksh",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "DevAssure",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Amicco",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "DecoverAI",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Quicklend",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Triple Tap",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Spybird",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Kalagato",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Propel",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Shuru",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Knot Dating",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Oyela",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Stan",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Omnivio",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Alltius",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Blockfenders",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "30 Sundays",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Aspire",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "iTribe",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Fleek",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Fego.ai",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Bimakavach",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "VegaPay",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Skydo",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        },
+        {
+          "name": "Finarkein Analytics",
+          "url": null,
+          "sector": null,
+          "source_url": "https://eximiusvc.com/portfolio-all/"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://eximiusvc.com/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Pearl Agarwal",
+          "designation": "Founder & Managing Partner",
+          "source_url": "https://eximiusvc.com/team/"
+        },
+        {
+          "name": "Preeti Nellore Sampat",
+          "designation": "Partner",
+          "source_url": "https://eximiusvc.com/team/"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://eximiusvc.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "stages": "As a pre-seed stage fund, we support startups in their earliest stages. Let’s just say, we write “Cheque Zero”",
+            "page_title": "Eximius Ventures | Pre-seed Stage Venture Capital in India",
+            "thesis": "We invest only out of pure conviction, driven by sectoral thesis and unique view on the space."
+          }
+        },
+        {
+          "source_url": "https://eximiusvc.com/thesis/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "sectors": "FinAI; Enterprise AI; Consumer AI",
+            "geography": "Focusing on Bharat to the World",
+            "location": "Delhi • Bangalore"
+          }
+        },
+        {
+          "source_url": "https://eximiusvc.com/portfolio-all/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "Sector filters FinAI, Enterprise AI, Consumer AI; first 30 names in page order recorded (the page does not show which filter each company belongs to in text)."
+          }
+        },
+        {
+          "source_url": "https://eximiusvc.com/team/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Pearl Agarwal (Founder & Managing Partner); Preeti Nellore Sampat (Partner)."
+          }
+        }
+      ],
+      "review_notes": [
+        "No cheque size is stated on the pages read. News headlines on the About page mention a $10M Fund I and a $30M Fund II, which are fund sizes, not cheques.",
+        "Sector mapping: FinAI→fintech and ai, Enterprise AI→enterprise and ai, Consumer AI→consumer and ai.",
+        "Preeti Nellore Sampat’s title is read as ‘Partner’; the next line on the page (‘IR - Capital Formation’) may be part of her title or another person’s — please check.",
+        "fund_type micro-vc is a judgement call based on fund sizes in headlines."
+      ]
+    },
+    {
+      "slug": "fireside-ventures",
+      "name": "Fireside Ventures",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://firesideventures.com/",
+      "description": "Building iconic consumer brands that create enduring value.",
+      "location": "Bengaluru, India",
+      "investment_thesis": "Enduring consumer brands are built together with founders who bring vision and resolve, with investors committed to sustained value creation, and with a deep sense of responsibility to the communities these brands serve. Our teams are organised by consumer verticals, allowing us to build conviction through sustained learning rather than isolated deals.",
+      "sectors": [
+        "consumer",
+        "d2c"
+      ],
+      "stages": null,
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Promom",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Unbound",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Anmasa",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "DUSQ (Innergize)",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Chosen",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Kisah",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Sports For Life",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Nester",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Earthful",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Antinorm",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Oroos Confectionery",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Cumin Co.",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Ace Blend",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Escape Plan",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Wellopia",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Underneat",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Troovy",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Sammmm",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Raaz App",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Terractive",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Beyond Appliances",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Tuco Intelligent",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "The Solved Skin",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Aukera",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Moxie Beauty",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Rozana",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Iluvia",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "NewMe",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Happi Planet",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        },
+        {
+          "name": "Frubon",
+          "url": null,
+          "sector": null,
+          "source_url": "https://firesideventures.com/blogs/portfolio"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://firesideventures.com/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Kanwaljit Singh",
+          "designation": "Founder & Managing Partner",
+          "source_url": "https://firesideventures.com/pages/team"
+        },
+        {
+          "name": "Vinay Singh",
+          "designation": "Co-Founder & Partner",
+          "source_url": "https://firesideventures.com/pages/team"
+        },
+        {
+          "name": "Kannan Sitaram",
+          "designation": "Co-Founder & Partner",
+          "source_url": "https://firesideventures.com/pages/team"
+        },
+        {
+          "name": "Dipanjan Basu",
+          "designation": "Co-Founder & Partner",
+          "source_url": "https://firesideventures.com/pages/team"
+        },
+        {
+          "name": "Adarsh Menon",
+          "designation": "Partner",
+          "source_url": "https://firesideventures.com/pages/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://firesideventures.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "Building iconic consumer brands that create enduring value",
+            "scale": "₹5,300 Cr Capital Managed; 69+ Brands; 4 Funds",
+            "geography": "Our portfolio of consumer brands shaping everyday life across India",
+            "sectors": "If you’re building in consumer, we’d like to hear from you."
+          }
+        },
+        {
+          "source_url": "https://firesideventures.com/pages/the-fireside-way",
+          "source_type": "official_website",
+          "extracted_information": {
+            "thesis": "Our teams are organised by consumer verticals, allowing us to build conviction through sustained learning rather than isolated deals.",
+            "stages": "The result is an organisation built to support founders across stages ... Built for every stage of the journey."
+          }
+        },
+        {
+          "source_url": "https://firesideventures.com/blogs/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "Category filters: Beauty & Personal Care, Food & Beverage, Health & Wellness, Home & Decor, Lifestyle, Future Of Commerce. First 30 brands in page order recorded; the page does not show each brand’s category in text."
+          }
+        },
+        {
+          "source_url": "https://firesideventures.com/pages/contact",
+          "source_type": "official_website",
+          "extracted_information": {
+            "location": "1st Floor, Miraya Rose, Varthur Hobli, Bengaluru, Karnataka – 560066"
+          }
+        },
+        {
+          "source_url": "https://firesideventures.com/pages/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Kanwaljit Singh (Founder & Managing Partner); Vinay Singh, Kannan Sitaram, Dipanjan Basu (Co-Founder & Partner); Adarsh Menon (Partner)."
+          }
+        }
+      ],
+      "review_notes": [
+        "Stages are not stated (‘built to support founders across stages’), so left null.",
+        "Sectors are consumer and d2c only, from ‘Building iconic consumer brands’; the portfolio filters are consumer categories (beauty, food, health, home, lifestyle).",
+        "The pitch page text did not load in a plain download; nothing was recorded from it.",
+        "No ticket size was found."
+      ]
+    },
+    {
+      "slug": "kalaari-capital",
+      "name": "Kalaari Capital",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://kalaari.com/",
+      "description": "We back audacious founders on their journey to build iconic companies.",
+      "location": "Bengaluru, India",
+      "investment_thesis": "Kalaari is a technology-focused fund, and we invest across consumer tech, deep tech and Enterprise AI. We like to partner with product-centric founders who bring deep, differentiated insights into the problem they are solving.",
+      "sectors": [
+        "consumer",
+        "deeptech",
+        "enterprise",
+        "ai"
+      ],
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": 40000000,
+      "ticket_max": 400000000,
+      "ticket_currency": "INR",
+      "ticket_is_estimate": false,
+      "ticket_source_url": "https://kalaari.com/seek-funding",
+      "portfolio": [
+        {
+          "name": "ActiveAI",
+          "url": null,
+          "sector": "AI/SaaS",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Aeria",
+          "url": null,
+          "sector": "AI/SaaS",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Agnext",
+          "url": null,
+          "sector": "B2B",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Agrim",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Articulus",
+          "url": null,
+          "sector": "DeepTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Attero",
+          "url": null,
+          "sector": "DeepTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Bluestone",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Bombay Play",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "ByteXL",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Cashkaro",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Chara Motors",
+          "url": null,
+          "sector": "DeepTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Clean Electric",
+          "url": null,
+          "sector": "DeepTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Convin",
+          "url": null,
+          "sector": "AI/SaaS",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Creative Galileo",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Curefit",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Deconstruct",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Digantara",
+          "url": null,
+          "sector": "DeepTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Dream11",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Elasticrun",
+          "url": null,
+          "sector": "B2B",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Eloelo",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Embibe",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Equilibrium",
+          "url": null,
+          "sector": "DeepTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Figr",
+          "url": null,
+          "sector": "AI/SaaS",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Haptik",
+          "url": null,
+          "sector": "AI/SaaS",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Healthplix",
+          "url": null,
+          "sector": "B2B",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "HerKey",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Hirebound",
+          "url": null,
+          "sector": "AI/SaaS",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Myntra",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Zivame",
+          "url": null,
+          "sector": "ConsumerTech",
+          "source_url": "https://kalaari.com/portfolio"
+        },
+        {
+          "name": "Zluri",
+          "url": null,
+          "sector": "AI/SaaS",
+          "source_url": "https://kalaari.com/portfolio"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://kalaari.com/seek-funding",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Vani Kola",
+          "designation": "Managing Director",
+          "source_url": "https://kalaari.com/teams"
+        },
+        {
+          "name": "Sampath P",
+          "designation": "Partner",
+          "source_url": "https://kalaari.com/teams"
+        },
+        {
+          "name": "Ashwin Kumaraswamy",
+          "designation": "Partner",
+          "source_url": "https://kalaari.com/teams"
+        },
+        {
+          "name": "Rajashree R",
+          "designation": "Venture Partner",
+          "source_url": "https://kalaari.com/teams"
+        },
+        {
+          "name": "N Balachandra",
+          "designation": "Venture Partner",
+          "source_url": "https://kalaari.com/teams"
+        },
+        {
+          "name": "Naresh Nagarajan",
+          "designation": "Venture Partner",
+          "source_url": "https://kalaari.com/teams"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://kalaari.com/seek-funding",
+          "source_type": "official_website",
+          "extracted_information": {
+            "sectors": "Kalaari is a technology-focused fund, and we invest across consumer tech, deep tech and Enterprise AI.",
+            "ticket_and_stages": "Our average first cheque size lies between INR 4 cr and 40 cr, across Pre-Seed to Series A. We double down on our portfolio companies in subsequent fund-raising rounds.",
+            "lead": "We prefer to be the lead investor. However, we are open to co- investing with other investors as well."
+          }
+        },
+        {
+          "source_url": "https://kalaari.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "We back audacious founders on their journey to build iconic companies.",
+            "geography": "Championing India’s Alpha",
+            "legal": "Kalaari Capital Partners India IV (Registration No. IN/AIF2/19-20/0695; Investment Manager: KCP Managers LLP)"
+          }
+        },
+        {
+          "source_url": "https://kalaari.com/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "73 company cards with sector and first-investment stage; first 30 in A-Z order recorded, minus two cards that did not parse cleanly. Stage counts on the page: Seed 31, Series A 29, Pre-Series A 6, Pre-Seed 4, Series B 3."
+          }
+        },
+        {
+          "source_url": "https://kalaari.com/teams",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Investment team: Vani Kola (Managing Director), Sampath P and Ashwin Kumaraswamy (Partner); Venture Partners: Rajashree R, N Balachandra, Naresh Nagarajan."
+          }
+        },
+        {
+          "source_url": "https://kalaari.com/contact-us",
+          "source_type": "official_website",
+          "extracted_information": {
+            "location": "Ground Floor, Unit-2 Navigator Building ITPB, Whitefield Road, Bengaluru, Karnataka – 560066"
+          }
+        }
+      ],
+      "review_notes": [
+        "Ticket range is the fund’s stated AVERAGE first cheque (INR 4 crore to 40 crore), stored as 40,000,000 to 400,000,000 INR.",
+        "Geography india is inferred from ‘Championing India’s Alpha’ and the Indian AIF registration; the site does not list investment geographies.",
+        "Enterprise AI was mapped to both enterprise and ai.",
+        "Only partners and venture partners are recorded; VPs, associates, services staff and the board are left out.",
+        "Two portfolio cards did not parse cleanly and were skipped instead of guessed."
+      ]
+    },
+    {
+      "slug": "nexus-venture-partners",
+      "name": "Nexus Venture Partners",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://www.nexusvp.com/",
+      "description": "Partnering early with Software, AI, and Frontier Tech founders for the long haul.",
+      "location": "Offices in Menlo Park, San Francisco, Bengaluru and Mumbai",
+      "investment_thesis": "Investing before the world agrees. We back founders before categories are clear, investing $1M-$25M from Pre-Seed through Series B.",
+      "sectors": [
+        "saas",
+        "ai",
+        "deeptech"
+      ],
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a",
+        "series-b"
+      ],
+      "geography": [
+        "india",
+        "us"
+      ],
+      "ticket_min": 1000000,
+      "ticket_max": 25000000,
+      "ticket_currency": "USD",
+      "ticket_is_estimate": false,
+      "ticket_source_url": "https://www.nexusvp.com/",
+      "portfolio": [
+        {
+          "name": "abCoffee",
+          "url": null,
+          "sector": "Consumer",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Aemon.ai",
+          "url": null,
+          "sector": "Enterprise, AI",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Agilitas Sports",
+          "url": null,
+          "sector": "Consumer",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Allo Health",
+          "url": null,
+          "sector": "Consumer",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Animall",
+          "url": null,
+          "sector": "Consumer",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Apollo.io",
+          "url": null,
+          "sector": "Enterprise, AI",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Arkin Net",
+          "url": null,
+          "sector": "Enterprise",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Aryaka",
+          "url": null,
+          "sector": "Enterprise",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "AskNicely",
+          "url": null,
+          "sector": "Enterprise",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "AssetPlus",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Aurva.io",
+          "url": null,
+          "sector": "Enterprise",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Avoca",
+          "url": null,
+          "sector": "AI",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Biz2Credit",
+          "url": null,
+          "sector": "Enterprise, Fintech",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Blackbox AI",
+          "url": null,
+          "sector": "AI",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Bolt.new",
+          "url": null,
+          "sector": "Enterprise, AI",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Brightpoint Studios",
+          "url": null,
+          "sector": "Consumer",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Browser Use",
+          "url": null,
+          "sector": "Enterprise, Open Source, AI",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Capgrid",
+          "url": null,
+          "sector": "Enterprise",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Circle Store",
+          "url": null,
+          "sector": "Consumer",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Clover Health",
+          "url": null,
+          "sector": "Consumer, Fintech",
+          "source_url": "https://www.nexusvp.com/companies"
+        },
+        {
+          "name": "Cognida.ai",
+          "url": null,
+          "sector": "Enterprise, AI",
+          "source_url": "https://www.nexusvp.com/companies"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.nexusvp.com/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Abhishek Sharma",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Amrut Rajkarne",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Anand Datta",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Anup Gupta",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Arjun Gandhi",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Jishnu Bhattacharjee",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "May Wang",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Nitisha Bansal",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Pratik Poddar",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Srinidhi Chari",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Suvir Sujan",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Vaishak Prashanth",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        },
+        {
+          "name": "Zenil Sanghvi",
+          "designation": null,
+          "source_url": "https://www.nexusvp.com/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.nexusvp.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "sectors": "Partnering early with Software, AI, and Frontier Tech founders for the long haul.",
+            "ticket_and_stages": "We back founders before categories are clear, investing $1M-$25M from Pre-Seed through Series B.",
+            "location": "Offices: Silicon Valley (Menlo Park), San Francisco, Bengaluru, Mumbai"
+          }
+        },
+        {
+          "source_url": "https://www.nexusvp.com/companies",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "150+ companies across AI and frontier tech. First 21 cards in A-Z order recorded with their sector labels.",
+            "portfolio_filters": "Sector filters: AI, Consumer, Enterprise, Fintech, Frontier Tech, Open Source. Location filters: U.S., India. Stage filters: Pre-Seed, Seed, Series A, Series B."
+          }
+        },
+        {
+          "source_url": "https://www.nexusvp.com/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Investments team listed by name and city only; no titles shown."
+          }
+        }
+      ],
+      "review_notes": [
+        "Ticket size $1M-$25M is stated by the fund itself, so ticket_is_estimate is false.",
+        "Geography india and us is inferred from office locations and the portfolio location filters (U.S., India); the site does not state an investment geography in words.",
+        "Team page lists the Investments team without titles, so designation is null.",
+        "Portfolio sector values are the site’s own labels, not the FundLens taxonomy.",
+        "Software was mapped to saas (judgement call); the portfolio also uses Consumer, Enterprise and Fintech labels, which were not added to sectors."
+      ]
+    },
+    {
+      "slug": "omnivore",
+      "name": "Omnivore",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://omnivore.vc/",
+      "description": "Omnivore is a venture capital firm investing in entrepreneurs building resilient agrifood systems for a volatile world.",
+      "location": "Bengaluru and Mumbai, India (also Delhi)",
+      "investment_thesis": "Supporting visionary founders building resilient agrifood systems for a volatile world. From deeptech and fintech to consumer brands and value chains, we back entrepreneurs across the full spectrum of the agrifood economy.",
+      "sectors": [
+        "agritech",
+        "deeptech",
+        "fintech",
+        "consumer"
+      ],
+      "stages": null,
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "AgNext",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Agrizy",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "AGRIM",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "altM",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Animall",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Aquaconnect",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Arboreal",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Arya",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Ayekart",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Barrix",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "BioPrime",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Celcius",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Cornext",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "DeHaat",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "DGV",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Ecozen",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Eruvaka",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Farmley",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Fibmold",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Fasal",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Finhaat",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Intello Labs",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Loopworm",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Manam Chocolate",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Niqo Robotics",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        },
+        {
+          "name": "Optimo Capital",
+          "url": null,
+          "sector": null,
+          "source_url": "https://omnivore.vc/portfolio"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://omnivore.vc/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Mark Kahn",
+          "designation": "Managing Partner",
+          "source_url": "https://omnivore.vc/teams"
+        },
+        {
+          "name": "Jinesh Shah",
+          "designation": "Managing Partner",
+          "source_url": "https://omnivore.vc/teams"
+        },
+        {
+          "name": "Reihem Roy",
+          "designation": "Partner",
+          "source_url": "https://omnivore.vc/teams"
+        },
+        {
+          "name": "Abhilash Sethi",
+          "designation": "Partner",
+          "source_url": "https://omnivore.vc/teams"
+        },
+        {
+          "name": "S Nagarajan",
+          "designation": "Venture Partner",
+          "source_url": "https://omnivore.vc/teams"
+        },
+        {
+          "name": "Arindom Datta",
+          "designation": "Venture Partner",
+          "source_url": "https://omnivore.vc/teams"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://omnivore.vc/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "via": "Site content served by the site’s own content API: https://omnivore.vc/api/home-page?populate=deep",
+            "description": "Omnivore is a venture capital firm investing in entrepreneurs building resilient agrifood systems for a volatile world.",
+            "sectors": "From deeptech and fintech to consumer brands and value chains, we back entrepreneurs across the full spectrum of the agrifood economy.",
+            "geography": "If you’re building for Bharat, the Global South, or a better food system - we want to hear from you."
+          }
+        },
+        {
+          "source_url": "https://omnivore.vc/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "via": "https://omnivore.vc/api/portfolio-page?populate=deep",
+            "portfolio": "Companies grouped under Emerging Technologies, Digital Value Chains, Inclusive Fintech, Sustainable Brands and Exited; first 26 names in page order recorded.",
+            "themes": "Emerging Technologies; Digital Value Chains; Inclusive Fintech; Sustainable Brands"
+          }
+        },
+        {
+          "source_url": "https://omnivore.vc/teams",
+          "source_type": "official_website",
+          "extracted_information": {
+            "via": "https://omnivore.vc/api/teams-page?populate=deep",
+            "team_members": "Mark Kahn (Managing Partner, Bengaluru) and Jinesh Shah (Managing Partner, Mumbai) — ‘Mark co-founded Omnivore with Jinesh Shah in 2010.’ Reihem Roy and Abhilash Sethi (Partner, Bengaluru); S Nagarajan (Venture Partner, Bengaluru); Arindom Datta (Venture Partner, Delhi)."
+          }
+        }
+      ],
+      "review_notes": [
+        "omnivore.vc renders with JavaScript and shows no text to page readers. Its content was read from the site’s own public content feed (/api/home-page, /api/teams-page, /api/portfolio-page), which is what the browser loads. No login or bot check was involved.",
+        "Stages are not stated in the content read, so left null.",
+        "‘Bharat, the Global South’ was mapped to india only; Global South has no FundLens geography.",
+        "The portfolio page groups companies under themes, but the feed order makes the company-to-theme link uncertain, so portfolio sector is null.",
+        "Sector mapping (agritech, deeptech, fintech, consumer) is from the fund’s own sentence; ‘value chains’ was not mapped."
+      ]
+    },
+    {
+      "slug": "peak-xv-partners",
+      "name": "Peak XV Partners",
+      "aliases": [
+        "Sequoia Capital India",
+        "Sequoia India/SEA"
+      ],
+      "fund_type": "vc",
+      "website": "https://www.peakxv.com/",
+      "description": "A global VC firm with 20+ years of experience partnering deeply with founders to build enduring companies.",
+      "location": "Offices in India, Singapore, the US and the UAE",
+      "investment_thesis": "We see value before consensus forms around it. We back founders before the world agrees. And when we commit, we stay for the long climb to the summit. We invest across stages and remain deeply committed through every phase of the journey.",
+      "sectors": null,
+      "stages": [
+        "seed",
+        "series-a",
+        "series-b",
+        "growth"
+      ],
+      "geography": [
+        "india",
+        "south-east-asia",
+        "us"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Airalo",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/airalo"
+        },
+        {
+          "name": "CRED",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/cred"
+        },
+        {
+          "name": "GoTo Group",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/goto"
+        },
+        {
+          "name": "Groww",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/groww"
+        },
+        {
+          "name": "Hightouch",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/hightouch"
+        },
+        {
+          "name": "Insider",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/insider"
+        },
+        {
+          "name": "Mamaearth",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/mamaearth"
+        },
+        {
+          "name": "Meesho",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/meesho"
+        },
+        {
+          "name": "Blinkit",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/blinkit-formerly-grofers"
+        },
+        {
+          "name": "OYO Rooms",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/oyo-rooms"
+        },
+        {
+          "name": "Pine Labs",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/pine-labs"
+        },
+        {
+          "name": "PostHog",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/posthog"
+        },
+        {
+          "name": "Razorpay",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/razorpay"
+        },
+        {
+          "name": "Supabase",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/supabase"
+        },
+        {
+          "name": "Tabby",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/tabby"
+        },
+        {
+          "name": "Zomato",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.peakxv.com/companies/zomato"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.peakxv.com/about-us",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Abhishek Mohan",
+          "designation": "Managing Director",
+          "source_url": "https://www.peakxv.com/our-team"
+        },
+        {
+          "name": "GV Ravishankar",
+          "designation": "Managing Director",
+          "source_url": "https://www.peakxv.com/our-team"
+        },
+        {
+          "name": "Mohit Bhatnagar",
+          "designation": "Managing Director",
+          "source_url": "https://www.peakxv.com/our-team"
+        },
+        {
+          "name": "Rajan Anandan",
+          "designation": "Managing Director",
+          "source_url": "https://www.peakxv.com/our-team"
+        },
+        {
+          "name": "Rohit Agarwal",
+          "designation": "Managing Director",
+          "source_url": "https://www.peakxv.com/our-team"
+        },
+        {
+          "name": "Sakshi Chopra",
+          "designation": "Managing Director",
+          "source_url": "https://www.peakxv.com/our-team"
+        },
+        {
+          "name": "Shailendra Singh",
+          "designation": "Managing Director",
+          "source_url": "https://www.peakxv.com/our-team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.peakxv.com/about-us",
+          "source_type": "official_website",
+          "extracted_information": {
+            "aliases": "We began our journey in 2006 as Sequoia Capital India, later expanding into Southeast Asia. In 2023, Sequoia Capital restructured its global business into independent entities, leading to the creation of Peak XV.",
+            "geography": "Today, as Peak XV, we invest across India, APAC, the United States, and other global innovation hubs.",
+            "stages": "We invest across stages and remain deeply committed through every phase of the journey",
+            "description": "A global VC firm with 20+ years of experience partnering deeply with founders to build enduring companies."
+          }
+        },
+        {
+          "source_url": "https://www.peakxv.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "stages": "Seed. Venture. Growth. Beyond.",
+            "page_title": "Peak XV Partners | Global Venture Capital Firm Investing Across Seed to Growth Stages",
+            "location": "Offices: US, India, Singapore, UAE",
+            "portfolio": "16 companies featured on the home page, each linking to its company page"
+          }
+        },
+        {
+          "source_url": "https://www.peakxv.com/faqs",
+          "source_type": "official_website",
+          "extracted_information": {
+            "aliases": "Going forward, Sequoia India/SEA will be known as Peak XV Partners globally."
+          }
+        }
+      ],
+      "review_notes": [
+        "Sectors are not stated on the site, so left null.",
+        "'Venture' in 'Seed. Venture. Growth.' was mapped to series-a and series-b (judgement call).",
+        "'APAC' was mapped to south-east-asia; 'other global innovation hubs' was not mapped to global.",
+        "Hightouch and Zomato names come from the company page URLs; the card text shows only a description.",
+        "No ticket size is published on the site."
+      ]
+    },
+    {
+      "slug": "pi-ventures",
+      "name": "pi Ventures",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://www.piventures.in/",
+      "description": "India’s pioneering deep-tech and AI fund, we make high-stake bets on disruptive, early-stage companies.",
+      "location": null,
+      "investment_thesis": "We back visionary founders leveraging cutting-edge technology to solve global problems. Believers in India’s potential to be a global deep-tech superpower, we invest with patience and a deep understanding of deep-tech innovation cycles.",
+      "sectors": [
+        "deeptech",
+        "ai",
+        "climate",
+        "healthtech"
+      ],
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": 250000,
+      "ticket_max": 3000000,
+      "ticket_currency": "USD",
+      "ticket_is_estimate": false,
+      "ticket_source_url": "https://www.piventures.in/",
+      "portfolio": [
+        {
+          "name": "Agnikul Cosmos",
+          "url": null,
+          "sector": "spacetech",
+          "source_url": "https://www.piventures.in/"
+        },
+        {
+          "name": "Pixis",
+          "url": null,
+          "sector": "AI",
+          "source_url": "https://www.piventures.in/"
+        },
+        {
+          "name": "Ottonomy",
+          "url": null,
+          "sector": "Robotics",
+          "source_url": "https://www.piventures.in/"
+        },
+        {
+          "name": "Locus",
+          "url": null,
+          "sector": "AI",
+          "source_url": "https://www.piventures.in/"
+        },
+        {
+          "name": "Quanfluence",
+          "url": null,
+          "sector": "Quantum computing",
+          "source_url": "https://www.piventures.in/"
+        },
+        {
+          "name": "Zero Cow Factory",
+          "url": null,
+          "sector": "Life Sciences",
+          "source_url": "https://www.piventures.in/"
+        },
+        {
+          "name": "Wysa",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.piventures.in/"
+        },
+        {
+          "name": "Niramai",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.piventures.in/"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.piventures.in/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Manish Singhal",
+          "designation": "Founding Partner",
+          "source_url": "https://www.piventures.in/team"
+        },
+        {
+          "name": "Shubham Sandeep",
+          "designation": "Partner",
+          "source_url": "https://www.piventures.in/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.piventures.in/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "India’s pioneering deep-tech and AI fund, we make high-stake bets on disruptive, early-stage companies.",
+            "ticket": "$250k - 3m cheque size",
+            "fund_size": "$85 m current Fund size; 25+ portfolio companies",
+            "portfolio": "Featured: Agnikul Cosmos (spacetech), Pixis (AI), Ottonomy (Robotics), Locus (AI), Quanfluence (Quantum computing), Zero Cow Factory (Life Sciences). Founder testimonials from Wysa (‘pi Ventures are an exceptional investor’) and Niramai (‘pi Ventures have been our excellent partners since inception of Niramai’)."
+          }
+        },
+        {
+          "source_url": "https://www.piventures.in/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "sector_filters": "Aerospace, AI, Automotive, Communication, Cryptography, Cyber Security, Energy, Life Sciences, Materials, Quantum, Robotics, Semiconductors, SpaceTech",
+            "note": "Company names are shown as logos only on this page."
+          }
+        },
+        {
+          "source_url": "https://www.piventures.in/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Manish Singhal (Founding Partner); Shubham Sandeep (Partner)."
+          }
+        }
+      ],
+      "review_notes": [
+        "‘Early-stage’ was mapped to seed and series-a; a $250k–$3m cheque fits that range (judgement call).",
+        "Sector mapping: deeptech, ai, climate (Energy filter), healthtech (Life Sciences filter).",
+        "The portfolio page shows logos only; recorded names come from the home page’s featured list and founder testimonials.",
+        "Office address was not found in the page text, so location is null."
+      ]
+    },
+    {
+      "slug": "prime-venture-partners",
+      "name": "Prime Venture Partners",
+      "aliases": [
+        "AngelPrime"
+      ],
+      "fund_type": "vc",
+      "website": "https://www.primevp.in/",
+      "description": "An early-stage venture capital fund led by Sanjay Swamy, Shripati Acharya, Amit Somani and Brij Bhushan. We are often the first institutional investor in category-defining tech startups.",
+      "location": "Bengaluru, India",
+      "investment_thesis": "Early-stage venture capital for tech-driven founders — sector agnostic, founders first. Our sweet spot is to back companies that have established some initial product market fit. We are long term, high-conviction investors and prefer to be lead investors.",
+      "sectors": null,
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": 1000000,
+      "ticket_max": 4000000,
+      "ticket_currency": "USD",
+      "ticket_is_estimate": false,
+      "ticket_source_url": "https://www.primevp.in/why-prime",
+      "portfolio": [
+        {
+          "name": "Finagg",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "KredX",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Hitwicket",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Poshn",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Sunstone eduversity",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Digii",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Bolt",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "OTO",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Zuper",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Dozee",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Waggle",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Wayground",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Freo",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "MyGate",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Niyo",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Wheelseye",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Hackerearth",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "PlanetSpark",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Wisdom Circle",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Tracxn",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "StrainX",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Tranzact",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Styldod",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Desible.ai",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Gallabox",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Hiration",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Oyela",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Kenko",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Punch",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        },
+        {
+          "name": "Knight Fintech",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.primevp.in/portfolio"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.primevp.in/about-us",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Sanjay Swamy",
+          "designation": "Founder & Managing Partner",
+          "source_url": "https://www.primevp.in/team"
+        },
+        {
+          "name": "Shripati Acharya",
+          "designation": "Founder & Managing Partner",
+          "source_url": "https://www.primevp.in/team"
+        },
+        {
+          "name": "Amit Somani",
+          "designation": "Managing Partner",
+          "source_url": "https://www.primevp.in/team"
+        },
+        {
+          "name": "Brij Bhushan",
+          "designation": "Managing Partner",
+          "source_url": "https://www.primevp.in/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.primevp.in/about-us",
+          "source_type": "official_website",
+          "extracted_information": {
+            "aliases": "It was originally called AngelPrime and renamed to Prime Venture Partners in 2015.",
+            "description": "an early-stage Venture Capital (VC) fund led by Sanjay Swamy, Shripati Acharya, Amit Somani & Brij Bhushan",
+            "geography": "Prime started in 2012 with the objective of building world class companies out of India.",
+            "scale": "$425M AUM; 50+ investments; 7 exits; 1 IPO"
+          }
+        },
+        {
+          "source_url": "https://www.primevp.in/why-prime",
+          "source_type": "official_website",
+          "extracted_information": {
+            "ticket": "The first cheque can be anywhere between $1M - $4M. Typically, we allocate about $8M - $10M per company in the life of the fund.",
+            "stages": "Seed, Pre-Series A, Series A ... In the past, we’ve invested between Seed to Series A",
+            "thesis": "Our sweet spot is to back companies that have established some initial product market fit",
+            "lead": "We are early-stage investors and prefer to be lead investors for founders"
+          }
+        },
+        {
+          "source_url": "https://www.primevp.in/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "sectors": "We are Early-Stage Venture Capital for Tech-Driven Founders — Sector Agnostic, Founders First"
+          }
+        },
+        {
+          "source_url": "https://www.primevp.in/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "About 54 companies; first 30 in page order recorded (one card, spelled both ‘Gilp’ and ‘Glip’, was skipped). Filter tabs: Fintech, AI + SaaS, Education, Gaming, Other. Cards show no per-company sector."
+          }
+        },
+        {
+          "source_url": "https://www.primevp.in/contact-us",
+          "source_type": "official_website",
+          "extracted_information": {
+            "location": "Priven Advisors, LLP — Miraya Rose, A block, 1st floor, 66/1, Varthur Rd, Siddapura, Whitefield, Bengaluru, Karnataka 560066"
+          }
+        },
+        {
+          "source_url": "https://www.primevp.in/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Sanjay Swamy and Shripati Acharya: Founder & Managing Partner; Amit Somani and Brij Bhushan: Managing Partner."
+          }
+        }
+      ],
+      "review_notes": [
+        "primevp.in was read by a page-reading agent; the key quotes (ticket, stages, former name, description, titles, portfolio names) were then confirmed in the raw page HTML.",
+        "The fund describes itself as ‘Sector Agnostic’, so sectors is null rather than a narrow list; the portfolio filter tabs are Fintech, AI + SaaS, Education, Gaming.",
+        "‘Seed, Pre-Series A, Series A’ was mapped to seed and series-a. The site also says it has invested at the idea stage, which was not mapped to pre-seed.",
+        "Ticket size is the stated first cheque ($1M–$4M); lifetime allocation per company is $8M–$10M (kept in sources).",
+        "The Bengaluru address appears under ‘Priven Advisors, LLP’ on the contact page; it was taken as Prime’s office (judgement call).",
+        "‘Quizizz is now Wayground’ — recorded under the current name Wayground."
+      ]
+    },
+    {
+      "slug": "speciale-invest",
+      "name": "Speciale Invest",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://www.specialeinvest.com/",
+      "description": "The DeepTech VC. We enable visionary founders building the next frontiers of humanity.",
+      "location": "Chennai, India (also Bengaluru)",
+      "investment_thesis": "We come in early with pre-seed and seed-stage investments, focusing on deep tech innovations across DeepTech Hardware and Software: novel energy and planetary health, human longevity and synthetic biology, beyond Earth and space tech, advanced manufacturing, and AI-led software.",
+      "sectors": [
+        "deeptech",
+        "ai",
+        "climate"
+      ],
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": 1000000,
+      "ticket_max": 1000000,
+      "ticket_currency": "USD",
+      "ticket_is_estimate": false,
+      "ticket_source_url": "https://www.specialeinvest.com/",
+      "portfolio": [
+        {
+          "name": "VyomIC",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.specialeinvest.com/post/why-we-doubled-down-on-vyomic-building-the-timing-and-navigation-layer-india-cannot-afford-to-rent"
+        },
+        {
+          "name": "AtomCrest",
+          "url": null,
+          "sector": null,
+          "source_url": "https://www.specialeinvest.com/post/why-we-backed-atomcrest-material-intelligence-that-keeps-up-with-the-line"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.specialeinvest.com/",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Vishesh Rajaram",
+          "designation": "Founding Partner",
+          "source_url": "https://www.specialeinvest.com/about"
+        },
+        {
+          "name": "Arjun Rao",
+          "designation": "Founding Partner",
+          "source_url": "https://www.specialeinvest.com/about"
+        },
+        {
+          "name": "Vijay Jacob",
+          "designation": "General Partner",
+          "source_url": "https://www.specialeinvest.com/about"
+        },
+        {
+          "name": "Krishnaswamy Srinivasan",
+          "designation": "General Partner & Chief Financial Officer",
+          "source_url": "https://www.specialeinvest.com/about"
+        },
+        {
+          "name": "Vishnu Rajeev",
+          "designation": "Investment Partner",
+          "source_url": "https://www.specialeinvest.com/about"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.specialeinvest.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "stages": "Early Stage Investment: We come in early with pre-seed and seed-stage investments.",
+            "ticket": "Investment Size: Our sweet spot is ~$1M , with half of our total fund reserved for follow-on investments.",
+            "sectors": "Focus Sectors: We focus on deep tech innovations across DeepTech Hardware and Software. Themes: Novel Energy & Planetary Health; Human Longevity & Synthetic Biology; Beyond Earth & Space Tech; Advanced Manufacturing; AI Led Software",
+            "location": "The Grid, 8/14, Central Ave, Kesavaperumalpuram Chennai, TN 600028; WeWork Galaxy, Shanthala Nagar, Ashok Nagar, Bengaluru, KA 560025",
+            "scale": "9+ Years; $140+ Mn; 45+ Companies"
+          }
+        },
+        {
+          "source_url": "https://www.specialeinvest.com/about",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Vishesh Rajaram and Arjun Rao (Founding Partner); Vijay Jacob (General Partner); Krishnaswamy Srinivasan (General Partner & Chief Financial Officer); Vishnu Rajeev (Investment Partner)."
+          }
+        },
+        {
+          "source_url": "https://www.specialeinvest.com/post/why-we-doubled-down-on-vyomic-building-the-timing-and-navigation-layer-india-cannot-afford-to-rent",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "Why we doubled down on VyomIC (blog post title)"
+          }
+        },
+        {
+          "source_url": "https://www.specialeinvest.com/post/why-we-backed-atomcrest-material-intelligence-that-keeps-up-with-the-line",
+          "source_type": "official_website",
+          "extracted_information": {
+            "portfolio": "Why We Backed AtomCrest (blog post title)"
+          }
+        }
+      ],
+      "review_notes": [
+        "The domain specialeinvest.com was found through a web search (my first guess, speciale.in, did not resolve) and confirmed by the site itself.",
+        "Ticket is the stated ‘sweet spot ~$1M’, recorded as min = max = 1,000,000 USD.",
+        "The portfolio page shows companies as images only, with no names in the text; only two companies named in the fund’s own blog post titles are recorded.",
+        "Sector mapping: deeptech, ai (‘AI Led Software’), climate (‘Novel Energy & Planetary Health’). Longevity/synthetic biology and space were kept under deeptech.",
+        "geography india is inferred from the Chennai and Bengaluru offices and blog focus; not stated as a policy."
+      ]
+    },
+    {
+      "slug": "stellaris-venture-partners",
+      "name": "Stellaris Venture Partners",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://www.stellarisvp.com/",
+      "description": "From ideas to infinity: backing stellar founders building iconic businesses.",
+      "location": "Bengaluru, India",
+      "investment_thesis": "We commit early. Whether you’re ideating or nearing your first revenue milestone, we’re here to back your vision of building resilient businesses. We value independent decision-making and lead all our investments. We each focus on specific sectors to build a deep, informed point of view.",
+      "sectors": [
+        "ai",
+        "saas",
+        "consumer",
+        "d2c",
+        "fintech",
+        "climate",
+        "mobility",
+        "healthtech",
+        "deeptech"
+      ],
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "geography": [
+        "india"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Allround",
+          "url": null,
+          "sector": "Consumer tech",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Arrowhead",
+          "url": null,
+          "sector": "AI",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Atlas",
+          "url": null,
+          "sector": "AI, Software",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Ayu Health",
+          "url": null,
+          "sector": "Consumer tech, Healthcare",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Beepkart",
+          "url": null,
+          "sector": "Consumer tech, Mobility",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Boomerang AI",
+          "url": null,
+          "sector": "Software, AI",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "CARPL",
+          "url": null,
+          "sector": "Healthcare, AI, Software",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Cirkla",
+          "url": null,
+          "sector": "Sustainability, Commerce",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Credflow",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Dashverse",
+          "url": null,
+          "sector": "Consumer tech, AI",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Dazzl",
+          "url": null,
+          "sector": "Commerce",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Drizz",
+          "url": null,
+          "sector": "AI, Software",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Factors.ai",
+          "url": null,
+          "sector": "Software, AI",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Flick TV",
+          "url": null,
+          "sector": "Consumer tech",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "GoodScore",
+          "url": null,
+          "sector": "Fintech, AI",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "GTM Buddy",
+          "url": null,
+          "sector": "Software, AI",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Hypto",
+          "url": null,
+          "sector": "Fintech, Software",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Kim",
+          "url": null,
+          "sector": "AI, Software",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Kiwi",
+          "url": null,
+          "sector": "Fintech",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Kombai",
+          "url": null,
+          "sector": "Software, AI",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Limechat",
+          "url": null,
+          "sector": "Software, AI",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Loadshare Networks",
+          "url": null,
+          "sector": "Commerce, Mobility, Logistics",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Loca Rides",
+          "url": null,
+          "sector": "Consumer tech",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Locofast",
+          "url": null,
+          "sector": "Commerce",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Lumio",
+          "url": null,
+          "sector": "Brands",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Mamaearth",
+          "url": null,
+          "sector": "Brands",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Manch",
+          "url": null,
+          "sector": "Consumer tech",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Material Depot",
+          "url": null,
+          "sector": "Commerce",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "MFine",
+          "url": null,
+          "sector": "Consumer tech, Healthcare",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        },
+        {
+          "name": "Nestasia",
+          "url": null,
+          "sector": "Brands",
+          "source_url": "https://www.stellarisvp.com/portfolio"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.stellarisvp.com/approach",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Aishwarya Makkar",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Alok Goyal",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Ishita Agarwal",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Naman Lahoty",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Pranav Condur",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Rahul Chowdhri",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Ritesh Banglani",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Sayantan Sarkar",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Spriha Biswas",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Swapnali Dalal",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Vardhan Dharnidharka",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        },
+        {
+          "name": "Varun Agarwal",
+          "designation": null,
+          "source_url": "https://www.stellarisvp.com/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.stellarisvp.com/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "stages": "it’s never too early to talk to us. We commit early. Whether you’re ideating or nearing your first revenue milestone, we’re here to back your vision ... 60% IDEA STAGE INVESTMENTS",
+            "description": "from ideas to infinity backing stellar founders building iconic businesses"
+          }
+        },
+        {
+          "source_url": "https://www.stellarisvp.com/approach",
+          "source_type": "official_website",
+          "extracted_information": {
+            "lead": "We value independent decision-making and lead all our investments.",
+            "location": "our journey started like many other startups – in a Bengaluru basement",
+            "geography": "We saw an opportunity for VC 2.0 in India – one that was stage-focused, expertise-driven ...",
+            "first_fund": "We launched our first fund of $90 million."
+          }
+        },
+        {
+          "source_url": "https://www.stellarisvp.com/portfolio",
+          "source_type": "official_website",
+          "extracted_information": {
+            "themes": "Theme filters: AI, Software, Consumer Tech, Brands, Fintech, Sustainability, Commerce, Mobility, Healthcare, Deeptech",
+            "portfolio": "53 company cards with theme and entry stage; first 30 in A-Z order recorded. Entry stages among them: {\"Seed\":16,\"Idea\":9,\"Series A\":5}"
+          }
+        },
+        {
+          "source_url": "https://www.stellarisvp.com/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "People tagged ‘Investor’ with their sector focus; no job titles are shown."
+          }
+        }
+      ],
+      "review_notes": [
+        "Stages: ‘ideating or nearing your first revenue milestone’ and ‘60% idea stage investments’ were mapped to pre-seed and seed; Series A was added because several portfolio cards show Series A as entry stage (judgement call).",
+        "Theme mapping: Software→saas, Brands→d2c, Sustainability→climate, Healthcare→healthtech, Consumer Tech→consumer. ‘Commerce’ was not mapped.",
+        "Location ‘Bengaluru’ comes from ‘our journey started … in a Bengaluru basement’; no office address was found on the pages read.",
+        "The team page shows people tagged ‘Investor’ without titles, so designation is null.",
+        "No ticket size was found."
+      ]
+    },
+    {
+      "slug": "together-fund",
+      "name": "Together Fund",
+      "aliases": [],
+      "fund_type": "vc",
+      "website": "https://www.together.fund/",
+      "description": "India’s first operator-led, AI-first venture capital fund in the US-India corridor that partners with ambitious, purpose-driven founders.",
+      "location": null,
+      "investment_thesis": "Partnering with visionary founders building AI-native startups that redefine global industries. We believe founders choose more than a check: they choose partners who roll up their sleeves and back bold bets with conviction before the metrics catch up.",
+      "sectors": [
+        "ai",
+        "healthtech"
+      ],
+      "stages": [
+        "seed"
+      ],
+      "geography": [
+        "india",
+        "us"
+      ],
+      "ticket_min": null,
+      "ticket_max": null,
+      "ticket_currency": null,
+      "ticket_is_estimate": false,
+      "ticket_source_url": null,
+      "portfolio": [
+        {
+          "name": "Architect Labs",
+          "url": null,
+          "sector": "Applied AI",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Capitol",
+          "url": null,
+          "sector": "Applied AI",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Composio",
+          "url": null,
+          "sector": "AI Infra/Tools",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Confido",
+          "url": null,
+          "sector": "Healthcare",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Emergent",
+          "url": null,
+          "sector": "AI Infra/Tools",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Gibran",
+          "url": null,
+          "sector": "AI Infra/Tools",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Hunar",
+          "url": null,
+          "sector": "AI Services",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Metaforms",
+          "url": null,
+          "sector": "Applied AI",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Presentations AI",
+          "url": null,
+          "sector": "Applied AI",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Rapid Claims",
+          "url": null,
+          "sector": "Healthcare",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Runable",
+          "url": null,
+          "sector": "Applied AI",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Spry Therapeutics",
+          "url": null,
+          "sector": "Healthcare",
+          "source_url": "https://www.together.fund/"
+        },
+        {
+          "name": "Wispr Flow",
+          "url": null,
+          "sector": "Applied AI",
+          "source_url": "https://www.together.fund/"
+        }
+      ],
+      "portfolio_is_partial": true,
+      "source_url": "https://www.together.fund/about",
+      "verified_at": "2026-12-20",
+      "team_members": [
+        {
+          "name": "Girish Mathrubootham",
+          "designation": "Co-founder & Managing Partner",
+          "source_url": "https://www.together.fund/team"
+        },
+        {
+          "name": "Manav Garg",
+          "designation": "Co-founder & Managing Partner",
+          "source_url": "https://www.together.fund/team"
+        },
+        {
+          "name": "Lakshmi Shankar",
+          "designation": "General Partner",
+          "source_url": "https://www.together.fund/team"
+        },
+        {
+          "name": "Shubham Gupta",
+          "designation": "Founding General Partner",
+          "source_url": "https://www.together.fund/team"
+        }
+      ],
+      "sources": [
+        {
+          "source_url": "https://www.together.fund/about",
+          "source_type": "official_website",
+          "extracted_information": {
+            "description": "We are India’s first Operator-led, AI-first venture capital fund in the US-India corridor that partners with ambitious, purpose-driven founders.",
+            "founded": "So, in 2021, we took a stand: we would be the partners we wished we had as founders."
+          }
+        },
+        {
+          "source_url": "https://www.together.fund/",
+          "source_type": "official_website",
+          "extracted_information": {
+            "thesis": "Partnering with visionary founders building AI-native startups that redefine global industries.",
+            "portfolio": "13 featured companies with category and ‘When we partnered’ stage: 11 Seed, 1 Series A (Capitol), 1 Series B (Wispr Flow)."
+          }
+        },
+        {
+          "source_url": "https://www.together.fund/team",
+          "source_type": "official_website",
+          "extracted_information": {
+            "team_members": "Girish Mathrubootham and Manav Garg (Co-founder & Managing Partner); Lakshmi Shankar (General Partner); Shubham Gupta (Founding General Partner)."
+          }
+        }
+      ],
+      "review_notes": [
+        "Stages: 11 of 13 featured companies were backed at Seed, so only seed is recorded (one Series A and one Series B exist; judgement call).",
+        "Geography india and us comes from ‘US-India corridor’.",
+        "Sectors: ai, plus healthtech from the ‘Healthcare’ category on portfolio cards.",
+        "No ticket size or office address was found on the pages read. The ‘$200M+’ figure on the About page has no label in the extracted text, so it was not used."
+      ]
+    }
+  ]
+}
