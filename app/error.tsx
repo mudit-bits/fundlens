@@ -11,7 +11,8 @@ export default function Error({ error, retry }: { error: unknown; retry: () => v
   }, [error]);
 
   return (
-    <StateMessage
+    <div className="p-4 md:p-6">
+      <StateMessage
       tone="error"
       icon={AlertTriangle}
       title="Something went wrong"
@@ -21,6 +22,7 @@ export default function Error({ error, retry }: { error: unknown; retry: () => v
           Try again
         </Button>
       }
-    />
+      />
+    </div>
   );
 }

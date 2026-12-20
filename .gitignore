@@ -42,3 +42,7 @@ next-env.d.ts
 
 # keep the template of variable names (no values) in Git
 !.env.example
+
+# test output
+/test-results/
+/playwright-report/

@@ -5,7 +5,8 @@ import { buttonVariants } from "@/components/ui/button";
 
 export default function NotFound() {
   return (
-    <StateMessage
+    <div className="p-4 md:p-6">
+      <StateMessage
       icon={SearchX}
       title="Page not found"
       description="The page you are looking for does not exist."
@@ -14,6 +15,7 @@ export default function NotFound() {
           Back to Discover
         </Link>
       }
-    />
+      />
+    </div>
   );
 }

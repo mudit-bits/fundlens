@@ -48,6 +48,17 @@ Note: in Windows PowerShell 5.1, `>` writes UTF-16, which breaks `types/database
 Run `npm run db:types` from Git Bash, or in PowerShell use
 `npx supabase gen types --lang=typescript --remote --schema public | Out-File -Encoding utf8 types/database.ts`.
 
+## Tests
+
+```powershell
+npm test                     # unit tests: filters, search, sorting, paging, currency
+npm run build                # the browser tests run against a production build
+npx playwright install chromium   # once per computer
+npm run test:e2e             # browser tests at desktop (1280x800) and mobile (390x844) sizes
+```
+
+The browser tests read the live Supabase data seeded from `data/funds.json`.
+
 ## Scripts
 
 - `npm run dev`: development server
