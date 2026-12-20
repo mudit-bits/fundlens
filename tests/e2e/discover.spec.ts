@@ -173,10 +173,10 @@ test("navigation: sidebar on desktop, menu on mobile", async ({ page }, info) =>
   const nav = page.getByRole("navigation", { name: "Main" });
   await expect(nav.getByRole("link", { name: "Discover" })).toHaveAttribute("aria-current", "page");
   await expect(nav.getByText("Saved investors")).toBeVisible();
-  // Built pages are links; later-phase items (About) are not links yet.
-  await expect(nav.getByRole("link")).toHaveText(["Discover", "Find my investors", "Saved investors"]);
+  // Every page in the sidebar is built and is a link.
+  await expect(nav.getByRole("link")).toHaveText(["Discover", "Find my investors", "Saved investors", "About"]);
   await expect(nav.getByRole("link", { name: "Find my investors" })).toHaveAttribute("href", "/match");
-  await expect(nav.getByText("About")).not.toHaveAttribute("href");
+  await expect(nav.getByRole("link", { name: "About" })).toHaveAttribute("href", "/about");
   await page.screenshot({ path: `test-results/screens/${info.project.name}-4-nav.png` });
   if (isMobile(page)) {
     await nav.getByRole("link", { name: "Discover" }).click();

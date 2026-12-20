@@ -13,7 +13,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: "Discover", icon: Compass, href: "/" },
   { label: "Find my investors", icon: Target, href: "/match" },
   { label: "Saved investors", icon: Bookmark, href: "/saved" },
-  { label: "About", icon: Info },
+  { label: "About", icon: Info, href: "/about" },
 ];
 
 export function AppNav({ onNavigate }: { onNavigate?: () => void }) {

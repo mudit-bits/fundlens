@@ -123,3 +123,38 @@ export async function getMatchFunds(): Promise<MatchFund[]> {
   if (error) throw new Error(`Could not load funds: ${error.message}`);
   return data.map((row) => toMatchFund({ ...row, fund_contacts: [] }));
 }
+
+export type LastScan = {
+  status: string;
+  pagesScanned: number;
+  contactsFound: number;
+  reason: string | null;
+  scannedAt: string;
+};
+
+/** The fund's most recent finished website scan, or null. Refreshed when a scan finishes. */
+export async function getLastScan(slug: string): Promise<LastScan | null> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("funds", `fund:${slug}`);
+
+  if (!SLUG_PATTERN.test(slug)) return null;
+  const { data, error } = await createBrowserClient()
+    .from("scans")
+    .select("status, pages_scanned, contacts_found, error, started_at, finished_at, funds!inner (slug)")
+    .eq("funds.slug", slug)
+    .neq("status", "running")
+    .order("started_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+
+  if (error) throw new Error(`Could not load scan: ${error.message}`);
+  if (!data) return null;
+  return {
+    status: data.status,
+    pagesScanned: data.pages_scanned,
+    contactsFound: data.contacts_found,
+    reason: data.error,
+    scannedAt: data.finished_at ?? data.started_at,
+  };
+}

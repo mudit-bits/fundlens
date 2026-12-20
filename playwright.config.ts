@@ -24,7 +24,7 @@ export default defineConfig({
     reuseExistingServer: false,
     // Browser tests run many searches from one address; scripts/check-matches.mts checks the real limit.
     // No Claude in browser tests: results stay predictable and cost nothing. `npm run check:matches -- --expect ai` tests Claude.
-    env: { MATCH_RATE_LIMIT: "1000", ANTHROPIC_API_KEY: "" },
+    env: { MATCH_RATE_LIMIT: "1000", ANTHROPIC_API_KEY: "", REMOVAL_REQUEST_EMAIL: "removals@fundlens.test" },
     timeout: 60_000,
   },
 });

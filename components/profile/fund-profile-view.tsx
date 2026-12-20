@@ -5,8 +5,10 @@ import type { FundProfile } from "@/lib/profile";
 import { BookmarkButton } from "@/components/saved/bookmark-button";
 import { CopyButton } from "./copy-button";
 import { SourceLink, SourceLinks, shortUrl } from "./source-links";
+import type { LastScan } from "@/lib/funds";
+import { WebsiteScan } from "./website-scan";
 
-export function FundProfileView({ profile }: { profile: FundProfile }) {
+export function FundProfileView({ profile, lastScan }: { profile: FundProfile; lastScan: LastScan | null }) {
   const { thesis, portfolio, team, contacts, sources } = profile;
 
   return (
@@ -55,7 +57,6 @@ export function FundProfileView({ profile }: { profile: FundProfile }) {
             ) : null}
           </div>
           <div data-slot="profile-actions" className="flex items-center gap-2">
-            {/* Reserved: "Scan website for contacts" (Phase 8). No button until it works. */}
             <BookmarkButton slug={profile.slug} name={profile.name} showLabel />
           </div>
         </div>
@@ -69,6 +70,8 @@ export function FundProfileView({ profile }: { profile: FundProfile }) {
           ) : null}
         </div>
       </header>
+
+      <WebsiteScan slug={profile.slug} website={profile.website?.url ?? null} lastScan={lastScan} />
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0 space-y-6">
