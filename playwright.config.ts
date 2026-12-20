@@ -23,7 +23,8 @@ export default defineConfig({
     url: "http://localhost:3123",
     reuseExistingServer: false,
     // Browser tests run many searches from one address; scripts/check-matches.mts checks the real limit.
-    env: { MATCH_RATE_LIMIT: "1000" },
+    // No Claude in browser tests: results stay predictable and cost nothing. `npm run check:matches -- --expect ai` tests Claude.
+    env: { MATCH_RATE_LIMIT: "1000", ANTHROPIC_API_KEY: "" },
     timeout: 60_000,
   },
 });
