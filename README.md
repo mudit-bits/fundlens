@@ -21,8 +21,22 @@ npm run dev                          # open http://localhost:3000
 | `SUPABASE_SECRET_KEY` | server only | yes (from Phase 2) |
 | `ANTHROPIC_API_KEY` | server only | no |
 | `ANTHROPIC_MODEL` | server only | no (default `claude-haiku-5-5`) |
+| `REMOVAL_REQUEST_EMAIL` | server only (About page) | recommended; without it the About page says removal requests are not set up |
+| `MATCH_RATE_LIMIT` / `MATCH_RATE_WINDOW_SECONDS` | server only | no (default 10 searches per 600 s) |
+| `SCAN_RATE_LIMIT` / `SCAN_RATE_WINDOW_SECONDS` | server only | no (default 5 scans per 3600 s; window at most 1 day) |
 
 `.env.local` is ignored by Git. Never put a secret in a `NEXT_PUBLIC_` variable.
+
+## Deploy (Vercel)
+
+Pushing to `main` on GitHub deploys to https://fundlens-nu.vercel.app.
+
+1. In Vercel → Settings → Environment Variables, set the variables above for Production. Mark `SUPABASE_SECRET_KEY` and `ANTHROPIC_API_KEY` as Sensitive.
+2. After changing a variable, redeploy (Deployments → ⋯ → Redeploy). `NEXT_PUBLIC_` values are built into the page.
+3. Apply new database migrations with `npx supabase db push --remote`.
+4. Run the checks: `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, `npm run test:e2e`, and `node --env-file=.env.local scripts/qa-security.mts --live https://fundlens-nu.vercel.app`.
+
+Free Supabase projects pause after about a week of low activity. If the site shows a database error, open the project in the Supabase dashboard and click **Restore project**.
 
 ## Database (Supabase, hosted; no Docker)
 
@@ -51,7 +65,7 @@ Run `npm run db:types` from Git Bash, or in PowerShell use
 ## Tests
 
 ```powershell
-npm test                     # unit tests: filters, search, sorting, paging, currency
+npm test                     # unit tests: filters, search, matching, scanner
 npm run build                # the browser tests run against a production build
 npx playwright install chromium   # once per computer
 npm run test:e2e             # browser tests at desktop (1280x800) and mobile (390x844) sizes
