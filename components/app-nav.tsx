@@ -33,13 +33,13 @@ export function AppNav({ onNavigate }: { onNavigate?: () => void }) {
             </span>
           );
         }
-        const active = pathname === href;
+        const active = pathname === href || (href === "/" && pathname.startsWith("/funds/"));
         return (
           <Link
             key={label}
             href={href}
             onClick={onNavigate}
-            aria-current={active ? "page" : undefined}
+            aria-current={pathname === href ? "page" : active ? "true" : undefined}
             className={cn(
               rowClass,
               "outline-none focus-visible:ring-2 focus-visible:ring-ring",

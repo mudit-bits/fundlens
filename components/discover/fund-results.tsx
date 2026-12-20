@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 import { formatRange } from "@/lib/currency";
 import { hasTicketFilter, searchMatch, ticketIn, type DiscoverState, type FundSummary } from "@/lib/discover";
@@ -89,8 +90,13 @@ function FundIdentity({ fund, state }: { fund: FundSummary; state: DiscoverState
   return (
     <div className="min-w-0 space-y-0.5">
       <div className="flex flex-wrap items-baseline gap-x-2">
-        {/* Plain text until fund profiles exist (Phase 5). */}
-        <span data-testid="fund-name" className="font-medium text-foreground">{fund.name}</span>
+        <Link
+          href={`/funds/${fund.slug}`}
+          data-testid="fund-name"
+          className="font-medium text-foreground underline-offset-2 hover:text-brand hover:underline"
+        >
+          {fund.name}
+        </Link>
         {type ? <span className="text-[11px] text-muted-foreground">{type}</span> : null}
         {fund.website ? (
           <a
